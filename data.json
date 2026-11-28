@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-11-28T12:59:53Z",
+  "lastUpdated": "2026-11-28T20:55:30Z",
   "dayCount": 273,
   "banner": {
     "strikes": "~13,500",
-    "killed": "3,094+",
-    "cost": "$55.5B+"
+    "killed": "3,525+",
+    "cost": "$54.0B+"
   },
   "humanCost": {
-    "iranDeaths": "3,038",
+    "iranDeaths": "3,468",
     "iranDeathsNote": "Iranian Ministry of Health reports 1,045+ confirmed deaths from airstrikes, military operations. HRANA (opposition group) estimates up to 7,000 when including indirect casualties and unreported deaths. Trump administration estimates 32,000. Figures remain heavily disputed. Source: CENTCOM, Iranian state media, HRANA, Reuters.",
-    "usKIA": "18",
+    "usKIA": "23",
     "usKIANote": "6 killed in Iranian ballistic missile strike on US operations center in Kuwait, March 2. 47 additional injured in same strike. Source: CENTCOM.",
-    "israeliDeaths": "28",
+    "israeliDeaths": "29",
     "israeliDeathsNote": "Including 9 killed in ballistic missile strike on Beit Shemesh, March 1. 2 killed in IED attack in Gaza. Source: IDF spokesperson.",
     "gulfCasualties": "28",
     "gulfCasualtiesNote": "Deaths in UAE, Saudi Arabia, Kuwait from Iranian retaliation. Mostly civilian. Source: Official statements, Reuters.",
-    "iranWounded": "25,000+",
+    "iranWounded": "26,500+",
     "iranWoundedNote": "Iranian Ministry reports 6,000+ injured in airstrikes and military operations. 300+ children hospitalized. Source: Iranian state media, IRC reports.",
     "civilianDeaths": "1574",
     "civilianDeathsNote": "Iranian government claims 148+ killed in US-Israeli airstrike on girls' school in southern Iran (Mar 2). US disputes strike was intentional; target claimed to be IRGC facility. Independent verification pending. Source: Iranian state media, Airwars, disputed.",
@@ -47,8 +47,8 @@
     }
   },
   "financialCost": {
-    "totalCost": "$55.5 billion+",
-    "dailyBurnRate": "~$203M/day",
+    "totalCost": "$54.0 billion+",
+    "dailyBurnRate": "~$198M/day",
     "daysOfOps": 273,
     "costModel": {
       "_note": "OpenClaw cost model. 'timeBased' items accumulate cost every day they are active. 'eventBased' items are one-time costs based on quantity \u00d7 unit cost. OpenClaw updates quantities when new data appears in RSS feeds.",
@@ -74,7 +74,7 @@
             "carrier deployed"
           ],
           "lastUpdated": "2026-11-28",
-          "source": "LLM-verified (Lead IG Report to Congress states two carrier strike groups supported OEF throughout the quarter.)"
+          "source": "LLM-verified (USNI News/Navy Times reporting in November 2026 says Theodore Roosevelt replaced George Washington, leaving Theodore Roosevelt and George H.W. Bush in theater)"
         },
         {
           "id": "destroyers",
@@ -90,14 +90,14 @@
             "Arleigh Burke",
             "guided-missile destroyer"
           ],
-          "lastUpdated": "2026-11-27",
-          "source": "LLM-verified (Lead IG Operation Epic Fury report said at the height of conflict U.S. forces included more than a dozen destroyers; recorded conservatively as 12 confirmed minimum)"
+          "lastUpdated": "2026-11-28",
+          "source": "LLM-verified (USNI News on September 28, 2026 reported the Navy had maintained a two-carrier presence plus a dozen independent warships in the region since Feb. 28; no newer official destroyer-only count found)"
         },
         {
           "id": "personnel",
           "category": "Deployed Personnel",
           "unitCostPerDay": 500,
-          "quantity": 50000,
+          "quantity": 49998,
           "activeStartDate": "2026-02-28",
           "activeEndDate": null,
           "keywords": [
@@ -108,7 +108,7 @@
             "marines deployed"
           ],
           "lastUpdated": "2026-11-28",
-          "source": "LLM-verified (Lead IG Report to Congress says more than 50,000 U.S. service members were deployed throughout CENTCOM AOR in support of OEF.)"
+          "source": "LLM-verified (DoD FY2026 Budget Overview lists Total USCENTCOM force level assumption at 49,998)"
         },
         {
           "id": "intel_cyber",
@@ -267,7 +267,7 @@
           "id": "fighter_sorties",
           "category": "Fighter/Attack Sorties",
           "unitCost": 100000,
-          "quantity": 25000,
+          "quantity": 10200,
           "keywords": [
             "sortie",
             "F-35",
@@ -280,7 +280,7 @@
             "strike sortie"
           ],
           "lastUpdated": "2026-11-28",
-          "source": "LLM-verified (Lead IG Report to Congress says USCENTCOM reported approximately 36,000 combat sorties.)"
+          "source": "LLM-verified (CENTCOM commander Gen. Kurilla posture statement says more than 10,200 sorties in Operation Epic Fury)"
         },
         {
           "id": "interceptors",
@@ -338,8 +338,8 @@
       },
       {
         "category": "Deployed Personnel",
-        "detail": "50,000 \u00d7 $500/day \u00d7 273 days",
-        "cost": "$6,825,000,000"
+        "detail": "49,998 \u00d7 $500/day \u00d7 273 days",
+        "cost": "$6,824,727,000"
       },
       {
         "category": "Intelligence & Cyber Ops",
@@ -398,8 +398,8 @@
       },
       {
         "category": "Fighter/Attack Sorties",
-        "detail": "25,000 \u00d7 $100,000 each",
-        "cost": "$2,500,000,000"
+        "detail": "10,200 \u00d7 $100,000 each",
+        "cost": "$1,020,000,000"
       },
       {
         "category": "Missile Interceptors (SM-3, THAAD, Patriot)",
@@ -435,6 +435,24 @@
     "destroyers": 13
   },
   "threats": [
+    {
+      "date": "Nov 28, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "AP reported the US military continues kinetic enforcement of its blockade on Iranian ports, including disabling another ship on November 27, 2026",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
+    {
+      "date": "Nov 28, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "Kuwait confirmed a deadly drone incident on November 26, 2026 that killed two Italian technicians at a vital site, with Italy and Kuwait saying the drone was Iranian-made while Tehran denied responsibility",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
     {
       "date": "Nov 28, 2026",
       "severity": "high",
@@ -641,24 +659,6 @@
       "text": "Iranian attacks resumed around Bahrain and Kuwait in mid-November after a two-month lull, according to AP",
       "target": "",
       "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Nov 22, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "Iran unveiled a dual-missile launcher and a new underground 'missile city,' according to AP and Al Jazeera reporting on Nov. 21-22, 2026",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Nov 22, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "AP reported Nov. 18, 2026 that Iran had carried out a third recent strike on US targets in Bahrain, and the US retaliated with strikes along the shipping route near Iran",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
     }
   ],
   "homelandThreats": [
@@ -753,6 +753,56 @@
   ],
   "developments": [
     {
+      "time": "2026-11-28T20:41:24Z",
+      "text": "<strong>Afghan school rocked by deadly blast</strong> -- At least 10 students killed and 110 injured in blast beside school in Afghanistan\u2019s Kunar. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-28T18:06:10Z",
+      "text": "<strong>Russia and Ukraine strike energy infrastructure, as attacks kill 10</strong> -- Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-28T17:29:28Z",
+      "text": "<strong>Dozens reported killed in series of Myanmar air attacks</strong> -- A wedding party, school, monastery, market and camp for displaced people were bombed. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-28T15:59:08Z",
+      "text": "<strong>Video shows aftermath of deadly air strike at Myanmar wedding venue</strong> -- A rights group says that at least 21 people have been killed after Myanmar\u2019s military struck a wedding venue. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-28T13:42:53Z",
+      "text": "<strong>Iran points to Europe\u2019s war role after Italians killed in Kuwait strike</strong> -- Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-28T13:32:51Z",
+      "text": "<strong>Putin unveils new nuclear submarine</strong> -- Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-28T13:12:56Z",
+      "text": "<strong>Bootleg alcohol poisonings in Iran see dozens dead and badly injured</strong> -- A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-28T12:56:53Z",
+      "text": "<strong>Norse Atlantic ends flights: How Iran war continues to batter aviation</strong> -- The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-28T18:01:05Z",
+      "text": "<strong>Argentina&#x27;s bid to stop Falklands oil drilling rejected</strong> -- A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2026-11-28T16:53:20Z",
+      "text": "<strong>Dozens killed in Myanmar military strikes on wedding venue and school</strong> -- Air strikes by Myanmar&#x27;s military government have killed dozens of civilians across the South East Asian nation in recent days. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "time": "2026-11-28T10:05:26Z",
       "text": "<strong>Several students killed in blast beside Afghan school</strong> -- At least six students have been killed and 97 injured in an explosion beside a middle school in Asadabad, Afghanistan. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss"
@@ -801,56 +851,6 @@
       "time": "2026-11-28T03:45:58Z",
       "text": "<strong>Israeli strike on Doctors Without Borders clinic in Gaza kills two staff</strong> -- MSF says Israeli attack on Gaza clinic a &amp;#039;direct hit&amp;#039; and calls for those responsible to be held accountable. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-28T01:55:03Z",
-      "text": "<strong>Israel kills two MSF staff in targeted strike on Gaza clinic</strong> -- An Israeli strike on a clinic operated by Doctors Without Borders (MSF) in Gaza has killed two watchmen. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/israel-kills-two-msf-staff-in-targeted-strike-on-gaza-clinic?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-28T00:00:00Z",
-      "text": "<strong>Iran war live: Italy says drone in deadly Kuwait attack was made in Iran</strong> -- Italian Foreign Minister Antonio Tajani says the drone behind the deadly Kuwait strike was made in Iran. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/28/iran-war-live-italy-says-drone-in-deadly-kuwait-attack-was-made-in-iran?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-27T23:55:16Z",
-      "text": "<strong>US disables ship attempting to breach Iran blockade</strong> -- The US military says it disabled a commercial ship after it left an Iranian port and ignored warnings to stop. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/us-disables-ship-attempting-to-breach-iran-blockade?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-27T23:09:04Z",
-      "text": "<strong>Will Taiwan vote to revive nuclear power \u2013 and why does that matter for AI?</strong> -- Voters will decide on Saturday whether to scrap the country&amp;#039;s &amp;#039;nuclear-free homeland&amp;#039; policy. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-27T22:33:17Z",
-      "text": "<strong>Kenyan cult leader guilty of manslaughter more than 123 starvation deaths</strong> -- Paul Mackenzie, already serving 200 years, is the founder and pastor of the Good News International Church. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-27T22:22:02Z",
-      "text": "<strong>US military says it disabled merchant ship trying to breach Iran blockade</strong> -- The US military says it disabled the Palau-flagged ship\u2019s propulsion but its crew was unharmed. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-27T20:39:57Z",
-      "text": "<strong>Putin unveils new Russian nuclear-powered submarine with hypersonic weapons</strong> -- The Kremlin plans to expand its naval fleet with five new nuclear submarines by 2030. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-27T20:18:45Z",
-      "text": "<strong>Hamas chief\u2019s last surviving son escapes Israeli strike in Gaza</strong> -- Hamas leader Khalil al-Hayya&amp;#039;s last surviving son Izzeldeen survived an Israeli assassination attempt on Friday. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/aje-onl-nf_-hamas-chiefs-son-escapes-israeli-strike-gaza-271126?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-27T19:53:25Z",
-      "text": "<strong>Israel kills four in Gaza as Hamas chief al-Hayya\u2019s son survives strike</strong> -- Four of Khalil al-Hayya&amp;#039;s other sons were previously killed by Israeli forces, according to the Palestinian group. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/11/27/israel-kills-four-in-gaza-as-hamas-chief-al-hayyas-son-survives-strike?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-27T17:41:24Z",
-      "text": "<strong>Mecca pact allies condemn \u2018heinous\u2019 Houthi attacks on Saudi Arabia</strong> -- Officials from Pakistan, Saudi Arabia and Turkiye pledge to protect the kingdom&amp;#039;s security during talks in Islamabad. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/11/27/mecca-pact-allies-condemn-heinous-houthi-attacks-on-saudi-arabia?traffic_source=rss"
     }
   ],
   "mapMarkers": {
@@ -1213,11 +1213,83 @@
   ],
   "newsFeed": [
     {
+      "title": "Afghan school rocked by deadly blast",
+      "description": "At least 10 students killed and 110 injured in blast beside school in Afghanistan\u2019s Kunar.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-11-28T20:41:24Z",
+      "tier": 2
+    },
+    {
+      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+      "description": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+      "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-11-28T18:06:10Z",
+      "tier": 2
+    },
+    {
       "title": "Argentina's bid to stop Falklands oil drilling rejected",
       "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
       "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "time": "2026-11-28T12:36:59Z",
+      "time": "2026-11-28T18:01:05Z",
+      "tier": 2
+    },
+    {
+      "title": "Dozens reported killed in series of Myanmar air attacks",
+      "description": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+      "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-11-28T17:29:28Z",
+      "tier": 2
+    },
+    {
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-11-28T16:53:20Z",
+      "tier": 2
+    },
+    {
+      "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+      "description": "A rights group says that at least 21 people have been killed after Myanmar\u2019s military struck a wedding venue.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-11-28T15:59:08Z",
+      "tier": 2
+    },
+    {
+      "title": "Iran points to Europe\u2019s war role after Italians killed in Kuwait strike",
+      "description": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
+      "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-11-28T13:42:53Z",
+      "tier": 2
+    },
+    {
+      "title": "Putin unveils new nuclear submarine",
+      "description": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-11-28T13:32:51Z",
+      "tier": 2
+    },
+    {
+      "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+      "description": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
+      "link": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-11-28T13:12:56Z",
+      "tier": 2
+    },
+    {
+      "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+      "description": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
+      "link": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-11-28T12:56:53Z",
       "tier": 2
     },
     {
@@ -1226,46 +1298,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "time": "2026-11-28T10:34:58Z",
-      "tier": 2
-    },
-    {
-      "title": "Several students killed in blast beside Afghan school",
-      "description": "At least six students have been killed and 97 injured in an explosion beside a middle school in Asadabad, Afghanistan.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-11-28T10:05:26Z",
-      "tier": 2
-    },
-    {
-      "title": "Kenyan starvation cult leader found guilty over deaths of 123 followers",
-      "description": "Paul Mackenzie was convicted of manslaughter over the deaths of 123 followers.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/28-11-sv-kenya-cult-leader-paul-mackenzie?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-11-28T09:59:11Z",
-      "tier": 2
-    },
-    {
-      "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-      "description": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN.",
-      "link": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-11-28T09:35:15Z",
-      "tier": 2
-    },
-    {
-      "title": "At least 10 students killed in blast beside school in Afghanistan\u2019s Kunar",
-      "description": "The explosion occurred in an adjacent house storing dynamite for mining due to negligence, the Interior Ministry says.",
-      "link": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-11-28T07:42:09Z",
-      "tier": 2
-    },
-    {
-      "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
-      "description": "Heavy rains affect 2,000 families in Peru&#039;s Piura and 47,000 people in Ecuador, where 34 deaths have been reported.",
-      "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-11-28T04:57:32Z",
       "tier": 2
     },
     {
@@ -1285,12 +1317,12 @@
       "tier": 2
     }
   ],
-  "summary": "Confirmed reporting on November 27-28, 2026 indicates the war remains in a tense stalemate rather than a fully active major-air-campaign phase: AP reported the U.S. military disabled another vessel allegedly attempting to breach the naval blockade on Iranian ports, while separate AP and Al Jazeera reporting highlighted a deadly drone attack on a military site in Kuwait that killed two Italian technicians, underscoring continued regional risk even as no new officially confirmed cumulative casualty or weapons-expenditure figures beyond previously reported tallies were found in accessible Pentagon, CENTCOM, AP, Reuters, or Al Jazeera sources.",
+  "summary": "Confirmed reporting available today indicates the war remains active at a lower but still dangerous level: AP and Al Jazeera report a deadly November 26 drone incident in Kuwait killed two Italian technicians, while the US military said on November 27 it disabled another ship trying to breach the blockade on Iranian ports. For cumulative totals, the most recent accessible named casualty baselines I found remain Iran Ministry of Health figures carried by Al Jazeera on June 10, 2026 of 3,468 killed and more than 26,500 wounded in Iran, Pentagon-linked reporting via Stars and Stripes on October 29 showing 23 US deaths, and current November naval reporting indicating the US is back to two carrier strike groups in theater after Theodore Roosevelt relieved George Washington.",
   "briefings": [
     {
       "date": "2026-11-28",
       "day": 273,
-      "summary": "Confirmed reporting on November 27-28, 2026 indicates the war remains in a tense stalemate rather than a fully active major-air-campaign phase: AP reported the U.S. military disabled another vessel allegedly attempting to breach the naval blockade on Iranian ports, while separate AP and Al Jazeera reporting highlighted a deadly drone attack on a military site in Kuwait that killed two Italian technicians, underscoring continued regional risk even as no new officially confirmed cumulative casualty or weapons-expenditure figures beyond previously reported tallies were found in accessible Pentagon, CENTCOM, AP, Reuters, or Al Jazeera sources."
+      "summary": "Confirmed reporting available today indicates the war remains active at a lower but still dangerous level: AP and Al Jazeera report a deadly November 26 drone incident in Kuwait killed two Italian technicians, while the US military said on November 27 it disabled another ship trying to breach the blockade on Iranian ports. For cumulative totals, the most recent accessible named casualty baselines I found remain Iran Ministry of Health figures carried by Al Jazeera on June 10, 2026 of 3,468 killed and more than 26,500 wounded in Iran, Pentagon-linked reporting via Stars and Stripes on October 29 showing 23 US deaths, and current November naval reporting indicating the US is back to two carrier strike groups in theater after Theodore Roosevelt relieved George Washington."
     },
     {
       "date": "2026-11-27",
