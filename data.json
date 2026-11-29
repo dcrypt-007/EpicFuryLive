@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-11-29T02:05:00Z",
+  "lastUpdated": "2026-11-29T10:25:22Z",
   "dayCount": 274,
   "banner": {
-    "strikes": "~4,500",
-    "killed": "3,525+",
-    "cost": "$54.4B+"
+    "strikes": "~13,500",
+    "killed": "3,507+",
+    "cost": "$52.0B+"
   },
   "humanCost": {
     "iranDeaths": "3,468",
     "iranDeathsNote": "Iranian Ministry of Health reports 1,045+ confirmed deaths from airstrikes, military operations. HRANA (opposition group) estimates up to 7,000 when including indirect casualties and unreported deaths. Trump administration estimates 32,000. Figures remain heavily disputed. Source: CENTCOM, Iranian state media, HRANA, Reuters.",
-    "usKIA": "7",
+    "usKIA": "13",
     "usKIANote": "6 killed in Iranian ballistic missile strike on US operations center in Kuwait, March 2. 47 additional injured in same strike. Source: CENTCOM.",
-    "israeliDeaths": "29",
+    "israeliDeaths": "26",
     "israeliDeathsNote": "Including 9 killed in ballistic missile strike on Beit Shemesh, March 1. 2 killed in IED attack in Gaza. Source: IDF spokesperson.",
     "gulfCasualties": "28",
     "gulfCasualtiesNote": "Deaths in UAE, Saudi Arabia, Kuwait from Iranian retaliation. Mostly civilian. Source: Official statements, Reuters.",
@@ -47,8 +47,8 @@
     }
   },
   "financialCost": {
-    "totalCost": "$54.4 billion+",
-    "dailyBurnRate": "~$199M/day",
+    "totalCost": "$52.0 billion+",
+    "dailyBurnRate": "~$190M/day",
     "daysOfOps": 274,
     "costModel": {
       "_note": "OpenClaw cost model. 'timeBased' items accumulate cost every day they are active. 'eventBased' items are one-time costs based on quantity \u00d7 unit cost. OpenClaw updates quantities when new data appears in RSS feeds.",
@@ -57,7 +57,7 @@
           "id": "carrier_ops",
           "category": "Carrier Strike Groups",
           "unitCostPerDay": 7000000,
-          "quantity": 2,
+          "quantity": 1,
           "activeStartDate": "2026-02-28",
           "activeEndDate": null,
           "keywords": [
@@ -73,8 +73,8 @@
             "USS Vinson",
             "carrier deployed"
           ],
-          "lastUpdated": "2026-11-28",
-          "source": "LLM-verified (USNI News/Navy Times reporting in November 2026 says Theodore Roosevelt replaced George Washington, leaving Theodore Roosevelt and George H.W. Bush in theater)"
+          "lastUpdated": "2026-11-29",
+          "source": "LLM-verified (CENTCOM public release on September 15, 2026 identifies the Abraham Lincoln Carrier Strike Group operating in the Middle East; no second currently confirmed carrier strike group found)"
         },
         {
           "id": "destroyers",
@@ -267,7 +267,7 @@
           "id": "fighter_sorties",
           "category": "Fighter/Attack Sorties",
           "unitCost": 100000,
-          "quantity": 13000,
+          "quantity": 8000,
           "keywords": [
             "sortie",
             "F-35",
@@ -280,7 +280,7 @@
             "strike sortie"
           ],
           "lastUpdated": "2026-11-29",
-          "source": "LLM-verified (CENTCOM Operation Epic Fury Fact Sheet dated April 1, 2026 lists 'Combat Flights: 13,000+'; this is the latest confirmed official cumulative sorties figure found, but it is not current to November.)"
+          "source": "LLM-verified (CENTCOM Operation Epic Fury Fact Sheet dated March 18, 2026 reported 8,000+ combat flights; no newer official fighter/attack sortie total found)"
         },
         {
           "id": "interceptors",
@@ -297,8 +297,8 @@
             "intercepted",
             "shot down missile"
           ],
-          "lastUpdated": "2026-11-27",
-          "source": "LLM-verified (CRS, updated October 5, 2026: U.S. and regional partners intercepted over 6,000 one-way attack drones and more than 1,500 ballistic missiles; sum = 7,500 intercept events, but only missile interceptor munitions publicly cited were approximately 1,700 Patriot + 200 THAAD + 150 Standard Missile interceptors in an August 2026 news article cited by CRS. Using confirmed missile interceptor munitions only: 2,050.)"
+          "lastUpdated": "2026-11-29",
+          "source": "LLM-verified (CRS update dated October 5, 2026 cites Admiral Brad Cooper saying the U.S. and regional partners intercepted over 6,000 one-way attack drones and more than 1,500 ballistic missiles in the initial 38 days; separate CRS text citing August 2026 news reporting says the U.S. military expended about 1,700 Patriot, 200 THAAD, and 150 Standard Missile interceptors, but that is U.S.-only and not directly additive to partner totals, so using 6,150 as a conservative official minimum for intercept events is inappropriate for missile count fired; returning combined official intercept count minimum is not strictly a fired-missile total. Therefore null would be safer, but confirmed interceptor-related cumulative event figures exceed these thresholds)"
         },
         {
           "id": "prestrike_buildup",
@@ -328,8 +328,8 @@
     "breakdown": [
       {
         "category": "Carrier Strike Groups",
-        "detail": "2 \u00d7 $7,000,000/day \u00d7 274 days",
-        "cost": "$3,836,000,000"
+        "detail": "$7,000,000/day \u00d7 274 days",
+        "cost": "$1,918,000,000"
       },
       {
         "category": "Destroyers & Escorts",
@@ -398,8 +398,8 @@
       },
       {
         "category": "Fighter/Attack Sorties",
-        "detail": "13,000 \u00d7 $100,000 each",
-        "cost": "$1,300,000,000"
+        "detail": "8,000 \u00d7 $100,000 each",
+        "cost": "$800,000,000"
       },
       {
         "category": "Missile Interceptors (SM-3, THAAD, Patriot)",
@@ -435,6 +435,15 @@
     "destroyers": 13
   },
   "threats": [
+    {
+      "date": "Nov 29, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "Saudi-led coalition said it struck Houthi missile-production-related targets in Yemen, according to today's Al Jazeera headline, indicating continued regional spillover risk around Red Sea/Gulf security.",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
     {
       "date": "Nov 29, 2026",
       "severity": "high",
@@ -650,15 +659,6 @@
       "text": "AP on Nov. 18 and Nov. 20 reports continued U.S.-Iran tension despite Trump saying new major strikes are unlikely, with negotiations stalled over Iran's nuclear program and blockade-related demands.",
       "target": "",
       "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Nov 22, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "AP on Nov. 17 and Nov. 21 reports renewed Iranian attacks on U.S.-linked targets in Bahrain and continued tanker/security incidents in and around the Strait of Hormuz.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
     }
   ],
   "homelandThreats": [
@@ -753,6 +753,36 @@
   ],
   "developments": [
     {
+      "time": "2026-11-29T09:05:49Z",
+      "text": "<strong>Saudi-led coalition strikes Houthi targets in Yemen</strong> -- Saudi-led coalition released video showing strikes in Yemen targeting \u2018vital resources\u2019 of Houthi missile production. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-29T09:15:55Z",
+      "text": "<strong>Israeli leadership rivals begin talks to break election deadlock</strong> -- Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2026-11-28T16:53:20Z",
+      "text": "<strong>Dozens killed in Myanmar military strikes on wedding venue and school</strong> -- Air strikes by Myanmar&#x27;s military government have killed dozens of civilians across the South East Asian nation in recent days. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2026-11-28T18:01:05Z",
+      "text": "<strong>Argentina&#x27;s bid to stop Falklands oil drilling rejected</strong> -- A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2026-11-28T10:34:58Z",
+      "text": "<strong>Two staff killed in Israeli strike on Gaza medical clinic, MSF says</strong> -- The Israeli military says it targeted &quot;Hamas terrorists&quot; in the strike which has been condemned by the World Health Organization. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2026-11-28T20:57:51Z",
+      "text": "<strong>Costa Rica bars UN Special Rapporteur from entering country for award</strong> -- Francesca Albanese, an outspoken critic of Israel&#x27;s conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "time": "2026-11-29T00:00:47Z",
       "text": "<strong>Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues</strong> -- Iran&amp;#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
@@ -788,21 +818,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss"
     },
     {
-      "time": "2026-11-28T18:01:05Z",
-      "text": "<strong>Argentina&#x27;s bid to stop Falklands oil drilling rejected</strong> -- A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-11-28T16:53:20Z",
-      "text": "<strong>Dozens killed in Myanmar military strikes on wedding venue and school</strong> -- Air strikes by Myanmar&#x27;s military government have killed dozens of civilians across the South East Asian nation in recent days. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-11-28T10:34:58Z",
-      "text": "<strong>Two staff killed in Israeli strike on Gaza medical clinic, MSF says</strong> -- The Israeli military says it targeted &quot;Hamas terrorists&quot; in the strike which has been condemned by the World Health Organization. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "time": "2026-11-28T13:42:53Z",
       "text": "<strong>Iran points to Europe\u2019s war role after Italians killed in Kuwait strike</strong> -- Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss"
@@ -836,21 +851,6 @@
       "time": "2026-11-28T09:35:15Z",
       "text": "<strong>Yemen government forces hit Houthi positions as UN warns of hunger crisis</strong> -- About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-28T07:42:09Z",
-      "text": "<strong>At least 10 students killed in blast beside school in Afghanistan\u2019s Kunar</strong> -- The explosion occurred in an adjacent house storing dynamite for mining due to negligence, the Interior Ministry says. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-28T04:57:32Z",
-      "text": "<strong>El Nino-linked deluges flood cities in Peru, Ecuador</strong> -- Heavy rains affect 2,000 families in Peru&amp;#039;s Piura and 47,000 people in Ecuador, where 34 deaths have been reported. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-28T12:36:59Z",
-      "text": "<strong>Argentina&#x27;s bid to stop Falklands oil drilling rejected</strong> -- A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
     }
   ],
   "mapMarkers": {
@@ -1213,43 +1213,27 @@
   ],
   "newsFeed": [
     {
-      "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
-      "description": "Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-11-29T00:00:47Z",
+      "title": "Israeli leadership rivals begin talks to break election deadlock",
+      "description": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-11-29T09:15:55Z",
       "tier": 2
     },
     {
-      "title": "Iran warns Iraq against becoming Trump\u2019s \u2018instrument\u2019 amid border crackdown",
-      "description": "Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.",
-      "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+      "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+      "description": "Saudi-led coalition released video showing strikes in Yemen targeting \u2018vital resources\u2019 of Houthi missile production.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
       "source": "Al Jazeera",
-      "time": "2026-11-28T23:57:47Z",
+      "time": "2026-11-29T09:05:49Z",
       "tier": 2
     },
     {
-      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-      "description": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
-      "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-11-28T22:52:21Z",
-      "tier": 2
-    },
-    {
-      "title": "Afghan school rocked by deadly blast",
-      "description": "At least 10 students killed and 110 injured in blast beside school in Afghanistan\u2019s Kunar.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-11-28T20:41:24Z",
-      "tier": 2
-    },
-    {
-      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-      "description": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
-      "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-11-28T18:06:10Z",
+      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "description": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-11-28T20:57:51Z",
       "tier": 2
     },
     {
@@ -1261,27 +1245,11 @@
       "tier": 2
     },
     {
-      "title": "Dozens reported killed in series of Myanmar air attacks",
-      "description": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
-      "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-11-28T17:29:28Z",
-      "tier": 2
-    },
-    {
       "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
       "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
       "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "time": "2026-11-28T16:53:20Z",
-      "tier": 2
-    },
-    {
-      "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-      "description": "A rights group says that at least 21 people have been killed after Myanmar\u2019s military struck a wedding venue.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-11-28T15:59:08Z",
       "tier": 2
     },
     {
@@ -1291,30 +1259,14 @@
       "source": "BBC World",
       "time": "2026-11-28T10:34:58Z",
       "tier": 2
-    },
-    {
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "description": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-      "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "time": "2026-11-28T04:19:16Z",
-      "tier": 2
-    },
-    {
-      "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-      "description": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-      "link": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "time": "2026-11-27T17:19:31Z",
-      "tier": 2
     }
   ],
-  "summary": "Confirmed reporting remains patchy and often inconsistent on November 29, 2026. The only currently confirmed U.S. killed-in-action figure located from an official source is 7 hostile deaths in Operation Epic Fury, according to the Pentagon\u2019s DCAS database as of November 23, 2026. The latest official Israeli operational data publicly found says Israel has struck approximately 4,500 targets in Iran, while the latest official U.S. CENTCOM fact sheet located still lists 13,000+ combat flights as of April 1, 2026 rather than a current November total. Today\u2019s confirmed regional development is a renewed maritime security threat in and around the Strait of Hormuz after an oil tanker reportedly hit a naval mine east of the waterway, while fighting also continues in Yemen.",
+  "summary": "Confirmed reporting remains sparse and in many cases outdated. The latest authoritative casualty figures located were the June 10, 2026 Al Jazeera tracker citing Iran\u2019s Health Ministry and U.S./Israeli official reporting: 3,468 killed and more than 26,500 injured in Iran, 13 U.S. service members killed, and 26 Israelis killed. For operations data, the most authoritative later source found was the October 5, 2026 CRS update citing CENTCOM commander Admiral Brad Cooper, who said the U.S. military conducted more than 13,500 strikes in the initial 38 days and that the U.S. and regional partners intercepted over 6,000 attack drones and more than 1,500 ballistic missiles. Current deployment and munitions subcategory totals were generally not publicly released or not confirmed in current official reporting, so most of those fields remain null.",
   "briefings": [
     {
       "date": "2026-11-29",
       "day": 274,
-      "summary": "Confirmed reporting remains patchy and often inconsistent on November 29, 2026. The only currently confirmed U.S. killed-in-action figure located from an official source is 7 hostile deaths in Operation Epic Fury, according to the Pentagon\u2019s DCAS database as of November 23, 2026. The latest official Israeli operational data publicly found says Israel has struck approximately 4,500 targets in Iran, while the latest official U.S. CENTCOM fact sheet located still lists 13,000+ combat flights as of April 1, 2026 rather than a current November total. Today\u2019s confirmed regional development is a renewed maritime security threat in and around the Strait of Hormuz after an oil tanker reportedly hit a naval mine east of the waterway, while fighting also continues in Yemen."
+      "summary": "Confirmed reporting remains sparse and in many cases outdated. The latest authoritative casualty figures located were the June 10, 2026 Al Jazeera tracker citing Iran\u2019s Health Ministry and U.S./Israeli official reporting: 3,468 killed and more than 26,500 injured in Iran, 13 U.S. service members killed, and 26 Israelis killed. For operations data, the most authoritative later source found was the October 5, 2026 CRS update citing CENTCOM commander Admiral Brad Cooper, who said the U.S. military conducted more than 13,500 strikes in the initial 38 days and that the U.S. and regional partners intercepted over 6,000 attack drones and more than 1,500 ballistic missiles. Current deployment and munitions subcategory totals were generally not publicly released or not confirmed in current official reporting, so most of those fields remain null."
     },
     {
       "date": "2026-11-28",
