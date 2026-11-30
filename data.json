@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-11-30T01:26:39Z",
+  "lastUpdated": "2026-11-30T11:36:39Z",
   "dayCount": 275,
   "banner": {
-    "strikes": "~16,800",
-    "killed": "3,633+",
-    "cost": "$53.9B+"
+    "strikes": "~12,300",
+    "killed": "20+",
+    "cost": "$54.6B+"
   },
   "humanCost": {
     "iranDeaths": "3,527",
@@ -13,7 +13,7 @@
     "usKIANote": "6 killed in Iranian ballistic missile strike on US operations center in Kuwait, March 2. 47 additional injured in same strike. Source: CENTCOM.",
     "israeliDeaths": "60",
     "israeliDeathsNote": "Including 9 killed in ballistic missile strike on Beit Shemesh, March 1. 2 killed in IED attack in Gaza. Source: IDF spokesperson.",
-    "gulfCasualties": "28",
+    "gulfCasualties": "2",
     "gulfCasualtiesNote": "Deaths in UAE, Saudi Arabia, Kuwait from Iranian retaliation. Mostly civilian. Source: Official statements, Reuters.",
     "iranWounded": "26,500+",
     "iranWoundedNote": "Iranian Ministry reports 6,000+ injured in airstrikes and military operations. 300+ children hospitalized. Source: Iranian state media, IRC reports.",
@@ -47,8 +47,8 @@
     }
   },
   "financialCost": {
-    "totalCost": "$53.9 billion+",
-    "dailyBurnRate": "~$196M/day",
+    "totalCost": "$54.6 billion+",
+    "dailyBurnRate": "~$198M/day",
     "daysOfOps": 275,
     "costModel": {
       "_note": "OpenClaw cost model. 'timeBased' items accumulate cost every day they are active. 'eventBased' items are one-time costs based on quantity \u00d7 unit cost. OpenClaw updates quantities when new data appears in RSS feeds.",
@@ -57,7 +57,7 @@
           "id": "carrier_ops",
           "category": "Carrier Strike Groups",
           "unitCostPerDay": 7000000,
-          "quantity": 1,
+          "quantity": 2,
           "activeStartDate": "2026-02-28",
           "activeEndDate": null,
           "keywords": [
@@ -73,8 +73,8 @@
             "USS Vinson",
             "carrier deployed"
           ],
-          "lastUpdated": "2026-11-29",
-          "source": "LLM-verified (CENTCOM public release on September 15, 2026 identifies the Abraham Lincoln Carrier Strike Group operating in the Middle East; no second currently confirmed carrier strike group found)"
+          "lastUpdated": "2026-11-30",
+          "source": "LLM-verified (AP, Nov. 29, 2026: U.S. military has maintained a constant presence of two aircraft carriers in the region; AP, Nov. 18, 2026 also reported one carrier was withdrawn.)"
         },
         {
           "id": "destroyers",
@@ -267,7 +267,7 @@
           "id": "fighter_sorties",
           "category": "Fighter/Attack Sorties",
           "unitCost": 100000,
-          "quantity": 25000,
+          "quantity": 13000,
           "keywords": [
             "sortie",
             "F-35",
@@ -280,7 +280,7 @@
             "strike sortie"
           ],
           "lastUpdated": "2026-11-30",
-          "source": "LLM-verified (Operation Epic Fury, Report to Congress, highlighted callout: USCENTCOM reported approximately 36,000 combat sorties during the reporting period. https://operationnels.com/wp-content/uploads/2026/10/OEF_Q3_JUN2026_FINAL_508-SECURE.pdf)"
+          "source": "LLM-verified (CENTCOM Operation Epic Fury fact sheet dated April 1, 2026 lists 13,000+ combat flights; no newer official cumulative fighter/attack sortie total located.)"
         },
         {
           "id": "interceptors",
@@ -328,8 +328,8 @@
     "breakdown": [
       {
         "category": "Carrier Strike Groups",
-        "detail": "$7,000,000/day \u00d7 275 days",
-        "cost": "$1,925,000,000"
+        "detail": "2 \u00d7 $7,000,000/day \u00d7 275 days",
+        "cost": "$3,850,000,000"
       },
       {
         "category": "Destroyers & Escorts",
@@ -398,8 +398,8 @@
       },
       {
         "category": "Fighter/Attack Sorties",
-        "detail": "25,000 \u00d7 $100,000 each",
-        "cost": "$2,500,000,000"
+        "detail": "13,000 \u00d7 $100,000 each",
+        "cost": "$1,300,000,000"
       },
       {
         "category": "Missile Interceptors (SM-3, THAAD, Patriot)",
@@ -435,6 +435,33 @@
     "destroyers": 13
   },
   "threats": [
+    {
+      "date": "Nov 30, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "Al Jazeera headline says Iran submitted a 'two-day proposal' to reopen the Strait of Hormuz via Oman mediation, while mine strikes on tankers were also reported.",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
+    {
+      "date": "Nov 30, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "AP on Nov. 27 reported the U.S. disabled another merchant ship allegedly trying to breach the naval blockade of Iranian ports.",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
+    {
+      "date": "Nov 30, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "AP/major-source reporting on Nov. 29-30 says Pakistan is sending troops to Saudi Arabia to strengthen defenses against Houthi attacks.",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
     {
       "date": "Nov 29, 2026",
       "severity": "high",
@@ -632,33 +659,6 @@
       "text": "Three ships reportedly caught fire after hitting mines in the Strait of Hormuz, according to the Al Jazeera headline provided in the prompt.",
       "target": "",
       "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Nov 24, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "Iranian attacks resumed against US targets in Bahrain after a roughly two-month lull, including strikes on radar facilities and a follow-on US retaliatory strike on a missile launch site on Qeshm Island, according to AP reporting on Nov. 17, 2026.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Nov 23, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "AP on Nov. 16 reported mines damaging multiple tankers in or near Hormuz, showing continued maritime threat to commercial shipping.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Nov 23, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "AP on Nov. 17-20 reported renewed Iranian attacks on Bahrain and Kuwait after a two-month lull, indicating an elevated risk of wider Gulf-state spillover.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
     }
   ],
   "homelandThreats": [
@@ -753,6 +753,51 @@
   ],
   "developments": [
     {
+      "time": "2026-11-30T11:07:01Z",
+      "text": "<strong>Houthis say \u2018peace\u2019 proposal sent to Oman for mediation with Saudis</strong> -- The proposal includes a complete ceasefire, ensuring that airports and ports remain open and free from blockade. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-30T10:53:11Z",
+      "text": "<strong>Is Iran carrying out double-tap attacks on ships passing through Hormuz?</strong> -- Experts say repeated strikes are part of Iran&amp;#039;s strategy to maximise damage and deter ships from transiting the strait. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-30T09:54:06Z",
+      "text": "<strong>Ex-Philippine leader Duterte pleads not guilty at ICC trial</strong> -- The former president is accused of orchestrating years-long &amp;#039;war on drugs&amp;#039; that rights groups say killed 30,000 people. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-30T09:43:01Z",
+      "text": "<strong>Pakistan sends troops to Saudi Arabia to help defend against Houthis</strong> -- Pakistan\u2019s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen\u2019s Houthis. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-30T05:41:56Z",
+      "text": "<strong>Yemen leader vows to continue military operations \u2018until Houthis defeated\u2019</strong> -- Yemen&amp;#039;s Rashad al-Alimi gives updates on ongoing military operations across Marib, Taiz, Saada and Hodeidah. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-30T03:57:40Z",
+      "text": "<strong>Iran\u2019s \u2018two-day proposal\u2019 to open Strait of Hormuz on table, Araghchi says</strong> -- Iran&amp;#039;s navy also says three oil tankers hit mines in the Strait of Hormuz, blaming &amp;#039;misleading assurances&amp;#039; from the US. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss"
+    },
+    {
+      "time": "2026-11-29T14:47:03Z",
+      "text": "<strong>Israeli leadership rivals discuss differences but no more talks planned, reports say</strong> -- Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the &quot;substantial differences&quot; between them. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2026-11-30T03:06:39Z",
+      "text": "<strong>Blaze at Hong Kong warehouse triggers probe and inspections</strong> -- The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2026-11-29T21:25:49Z",
+      "text": "<strong>Houthis say they targeted Saudi gas facilities and port of Jeddah</strong> -- The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "time": "2026-11-30T00:00:00Z",
       "text": "<strong>Iran war live: Tehran says no progress in US talks; Yemen\u2019s Ras Isa hit</strong> -- Araghchi says &amp;#039;no new development&amp;#039; in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss"
@@ -766,16 +811,6 @@
       "time": "2026-11-29T19:14:13Z",
       "text": "<strong>Saudi-led coalition urges Houthis to return to negotiations</strong> -- Saudi-led coalition spokesperson Turki al-Maliki says Yemen\u2019s war could end \u201ctomorrow\u201d if the Houthis return to talks. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-29T14:47:03Z",
-      "text": "<strong>Israeli leadership rivals discuss differences but no more talks planned, reports say</strong> -- Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the &quot;substantial differences&quot; between them. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-11-29T21:25:49Z",
-      "text": "<strong>Houthis say they targeted Saudi gas facilities and port of Jeddah</strong> -- The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "time": "2026-11-28T16:53:20Z",
@@ -816,41 +851,6 @@
       "time": "2026-11-29T13:12:25Z",
       "text": "<strong>As Houthis advance on Aden, another aid lifeline for Yemen is at risk</strong> -- Aden, the government&amp;#039;s interim capital and Yemen&amp;#039;s aid hub, could be the next front line. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-29T09:05:49Z",
-      "text": "<strong>Saudi-led coalition strikes Houthi targets in Yemen</strong> -- Saudi-led coalition released video showing strikes in Yemen targeting \u2018vital resources\u2019 of Houthi missile production. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-29T09:15:55Z",
-      "text": "<strong>Israeli leadership rivals begin talks to break election deadlock</strong> -- Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-11-29T00:00:47Z",
-      "text": "<strong>Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues</strong> -- Iran&amp;#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-28T23:57:47Z",
-      "text": "<strong>Iran warns Iraq against becoming Trump\u2019s \u2018instrument\u2019 amid border crackdown</strong> -- Iraq&amp;#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-28T22:52:21Z",
-      "text": "<strong>El Nino floods hit Peru and Ecuador, forcing rescues and evacuations</strong> -- Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-28T20:41:24Z",
-      "text": "<strong>Afghan school rocked by deadly blast</strong> -- At least 10 students killed and 110 injured in blast beside school in Afghanistan\u2019s Kunar. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss"
-    },
-    {
-      "time": "2026-11-28T18:06:10Z",
-      "text": "<strong>Russia and Ukraine strike energy infrastructure, as attacks kill 10</strong> -- Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss"
     }
   ],
   "mapMarkers": {
@@ -1213,11 +1213,59 @@
   ],
   "newsFeed": [
     {
-      "title": "Iran war live: Tehran says no progress in US talks; Yemen\u2019s Ras Isa hit",
-      "description": "Araghchi says &#039;no new development&#039; in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+      "title": "Houthis say \u2018peace\u2019 proposal sent to Oman for mediation with Saudis",
+      "description": "The proposal includes a complete ceasefire, ensuring that airports and ports remain open and free from blockade.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
       "source": "Al Jazeera",
-      "time": "2026-11-30T00:00:00Z",
+      "time": "2026-11-30T11:07:01Z",
+      "tier": 2
+    },
+    {
+      "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+      "description": "Experts say repeated strikes are part of Iran&#039;s strategy to maximise damage and deter ships from transiting the strait.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-11-30T10:53:11Z",
+      "tier": 2
+    },
+    {
+      "title": "Ex-Philippine leader Duterte pleads not guilty at ICC trial",
+      "description": "The former president is accused of orchestrating years-long &#039;war on drugs&#039; that rights groups say killed 30,000 people.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-11-30T09:54:06Z",
+      "tier": 2
+    },
+    {
+      "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+      "description": "Pakistan\u2019s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen\u2019s Houthis.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-11-30T09:43:01Z",
+      "tier": 2
+    },
+    {
+      "title": "Yemen leader vows to continue military operations \u2018until Houthis defeated\u2019",
+      "description": "Yemen&#039;s Rashad al-Alimi gives updates on ongoing military operations across Marib, Taiz, Saada and Hodeidah.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-11-30T05:41:56Z",
+      "tier": 2
+    },
+    {
+      "title": "Iran\u2019s \u2018two-day proposal\u2019 to open Strait of Hormuz on table, Araghchi says",
+      "description": "Iran&#039;s navy also says three oil tankers hit mines in the Strait of Hormuz, blaming &#039;misleading assurances&#039; from the US.",
+      "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-11-30T03:57:40Z",
+      "tier": 2
+    },
+    {
+      "title": "Blaze at Hong Kong warehouse triggers probe and inspections",
+      "description": "The blaze occured just days after the first anniversary of the Wang Fuk Court fire which killed 168 people.",
+      "link": "https://www.bbc.co.uk/news/articles/cwe9kdn0g3mro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-11-30T03:06:39Z",
       "tier": 2
     },
     {
@@ -1229,68 +1277,20 @@
       "tier": 2
     },
     {
-      "title": "\u2018Patently false\u2019: SpaceX denies claims that Iran used Starlink to attack US",
-      "description": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
-      "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-11-29T21:14:23Z",
-      "tier": 2
-    },
-    {
-      "title": "Saudi-led coalition urges Houthis to return to negotiations",
-      "description": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen\u2019s war could end \u201ctomorrow\u201d if the Houthis return to talks.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-11-29T19:14:13Z",
-      "tier": 2
-    },
-    {
       "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
       "description": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
       "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "time": "2026-11-29T14:47:03Z",
       "tier": 2
-    },
-    {
-      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-      "description": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "time": "2026-11-28T20:57:51Z",
-      "tier": 2
-    },
-    {
-      "title": "Argentina's bid to stop Falklands oil drilling rejected",
-      "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "time": "2026-11-28T18:01:05Z",
-      "tier": 2
-    },
-    {
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "time": "2026-11-28T16:53:20Z",
-      "tier": 2
-    },
-    {
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "time": "2026-11-28T10:34:58Z",
-      "tier": 2
     }
   ],
-  "summary": "Confirmed reporting available today remains sparse and largely points to a prolonged stalemate rather than major new battlefield shifts. AP reported on November 27-29, 2026 that the U.S.-Iran war has settled into a quiet stalemate while diplomatic efforts remain uncertain, with regional spillover continuing through attacks on shipping and Gulf infrastructure. The best confirmed cumulative casualty figures still located in named-source reporting are 3,527 dead in Iran, 18 U.S. dead, 60 Israelis killed, and 28 killed in Gulf states, while the latest official U.S. oversight report continues to document more than 50,000 U.S. personnel deployed, more than a dozen destroyers at peak, and approximately 36,000 combat sorties during the core OEF period.",
+  "summary": "Confirmed reporting available on November 30, 2026 indicates the conflict remains in a low-intensity but unstable phase: AP reported Iran is suffering severe economic strain under the U.S. blockade, the Pentagon-associated U.S. death count most recently accessible via AP remains 18 combat-related service-member deaths, AP reported two foreign deaths in Kuwait from an Iranian drone attack, the U.S. has maintained two aircraft carriers in the region after withdrawing one earlier in November, and maritime tensions remain elevated with the U.S. disabling another ship accused of trying to breach the blockade while diplomacy around Hormuz continues.",
   "briefings": [
     {
       "date": "2026-11-30",
       "day": 275,
-      "summary": "Confirmed reporting available today remains sparse and largely points to a prolonged stalemate rather than major new battlefield shifts. AP reported on November 27-29, 2026 that the U.S.-Iran war has settled into a quiet stalemate while diplomatic efforts remain uncertain, with regional spillover continuing through attacks on shipping and Gulf infrastructure. The best confirmed cumulative casualty figures still located in named-source reporting are 3,527 dead in Iran, 18 U.S. dead, 60 Israelis killed, and 28 killed in Gulf states, while the latest official U.S. oversight report continues to document more than 50,000 U.S. personnel deployed, more than a dozen destroyers at peak, and approximately 36,000 combat sorties during the core OEF period."
+      "summary": "Confirmed reporting available on November 30, 2026 indicates the conflict remains in a low-intensity but unstable phase: AP reported Iran is suffering severe economic strain under the U.S. blockade, the Pentagon-associated U.S. death count most recently accessible via AP remains 18 combat-related service-member deaths, AP reported two foreign deaths in Kuwait from an Iranian drone attack, the U.S. has maintained two aircraft carriers in the region after withdrawing one earlier in November, and maritime tensions remain elevated with the U.S. disabling another ship accused of trying to breach the blockade while diplomacy around Hormuz continues."
     },
     {
       "date": "2026-11-29",
