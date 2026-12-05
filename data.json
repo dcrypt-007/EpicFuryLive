@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-05T10:43:07Z",
+  "lastUpdated": "2026-12-05T19:15:33Z",
   "dayCount": 280,
   "banner": {
-    "strikes": "~16,800",
-    "killed": "3,045+",
-    "cost": "$53.1B+"
+    "strikes": "~18,000",
+    "killed": "3,137+",
+    "cost": "$54.9B+"
   },
   "humanCost": {
     "iranDeaths": "3,038",
     "iranDeathsNote": "Iranian Ministry of Health reports 1,045+ confirmed deaths from airstrikes, military operations. HRANA (opposition group) estimates up to 7,000 when including indirect casualties and unreported deaths. Trump administration estimates 32,000. Figures remain heavily disputed. Source: CENTCOM, Iranian state media, HRANA, Reuters.",
-    "usKIA": "7",
+    "usKIA": "11",
     "usKIANote": "6 killed in Iranian ballistic missile strike on US operations center in Kuwait, March 2. 47 additional injured in same strike. Source: CENTCOM.",
     "israeliDeaths": "60",
     "israeliDeathsNote": "Including 9 killed in ballistic missile strike on Beit Shemesh, March 1. 2 killed in IED attack in Gaza. Source: IDF spokesperson.",
@@ -17,7 +17,7 @@
     "gulfCasualtiesNote": "Deaths in UAE, Saudi Arabia, Kuwait from Iranian retaliation. Mostly civilian. Source: Official statements, Reuters.",
     "iranWounded": "25,000+",
     "iranWoundedNote": "Iranian Ministry reports 6,000+ injured in airstrikes and military operations. 300+ children hospitalized. Source: Iranian state media, IRC reports.",
-    "civilianDeaths": "2100",
+    "civilianDeaths": "1701",
     "civilianDeathsNote": "Iranian government claims 148+ killed in US-Israeli airstrike on girls' school in southern Iran (Mar 2). US disputes strike was intentional; target claimed to be IRGC facility. Independent verification pending. Source: Iranian state media, Airwars, disputed.",
     "chartData": {
       "dates": [
@@ -47,8 +47,8 @@
     }
   },
   "financialCost": {
-    "totalCost": "$53.1 billion+",
-    "dailyBurnRate": "~$189M/day",
+    "totalCost": "$54.9 billion+",
+    "dailyBurnRate": "~$196M/day",
     "daysOfOps": 280,
     "costModel": {
       "_note": "OpenClaw cost model. 'timeBased' items accumulate cost every day they are active. 'eventBased' items are one-time costs based on quantity \u00d7 unit cost. OpenClaw updates quantities when new data appears in RSS feeds.",
@@ -74,7 +74,7 @@
             "carrier deployed"
           ],
           "lastUpdated": "2026-12-05",
-          "source": "LLM-verified (U.S. Navy May 2026 Shipbuilding Plan states two carrier strike groups supported Operation Epic Fury; AP Dec. 4 reports continuing U.S. naval operations in the Gulf but gives no newer higher/lower confirmed carrier count.)"
+          "source": "LLM-verified (DoW Lead IG Report to Congress states two carrier strike groups supported OEF throughout the quarter; no newer confirmed official theater total found)"
         },
         {
           "id": "destroyers",
@@ -97,7 +97,7 @@
           "id": "personnel",
           "category": "Deployed Personnel",
           "unitCostPerDay": 500,
-          "quantity": 45729,
+          "quantity": 50000,
           "activeStartDate": "2026-02-28",
           "activeEndDate": null,
           "keywords": [
@@ -107,8 +107,8 @@
             "soldiers deployed",
             "marines deployed"
           ],
-          "lastUpdated": "2026-12-04",
-          "source": "LLM-verified (DoD FY2026 Defense Budget Overview lists Total USCENTCOM force level assumption at 45,729 (39,729 deployed strength + 6,000 forces afloat). This is the closest official deployed total found.)"
+          "lastUpdated": "2026-12-05",
+          "source": "LLM-verified (DoW Lead IG Report to Congress: more than 50,000 U.S. service members deployed throughout USCENTCOM AOR in support of OEF)"
         },
         {
           "id": "intel_cyber",
@@ -267,7 +267,7 @@
           "id": "fighter_sorties",
           "category": "Fighter/Attack Sorties",
           "unitCost": 100000,
-          "quantity": 13000,
+          "quantity": 25000,
           "keywords": [
             "sortie",
             "F-35",
@@ -280,7 +280,7 @@
             "strike sortie"
           ],
           "lastUpdated": "2026-12-05",
-          "source": "LLM-verified (CENTCOM April 1, 2026 fact sheet reported 13,000+ combat flights.)"
+          "source": "LLM-verified (USCENTCOM/DoW Lead IG Report: approximately 36,000 combat sorties conducted during major combat operations)"
         },
         {
           "id": "interceptors",
@@ -338,8 +338,8 @@
       },
       {
         "category": "Deployed Personnel",
-        "detail": "45,729 \u00d7 $500/day \u00d7 280 days",
-        "cost": "$6,402,060,000"
+        "detail": "50,000 \u00d7 $500/day \u00d7 280 days",
+        "cost": "$7,000,000,000"
       },
       {
         "category": "Intelligence & Cyber Ops",
@@ -398,8 +398,8 @@
       },
       {
         "category": "Fighter/Attack Sorties",
-        "detail": "13,000 \u00d7 $100,000 each",
-        "cost": "$1,300,000,000"
+        "detail": "25,000 \u00d7 $100,000 each",
+        "cost": "$2,500,000,000"
       },
       {
         "category": "Missile Interceptors (SM-3, THAAD, Patriot)",
@@ -435,6 +435,24 @@
     "destroyers": 13
   },
   "threats": [
+    {
+      "date": "Dec 5, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "AP reported on December 2-4, 2026 renewed scrutiny of force protection after the March 1 Iranian drone strike on Port Shuaiba, Kuwait, that killed six U.S. soldiers.",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
+    {
+      "date": "Dec 5, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "AP reported on December 5, 2026 that the war remains volatile after Doha Forum remarks by Iranian Foreign Minister Abbas Araghchi.",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
     {
       "date": "Dec 5, 2026",
       "severity": "high",
@@ -641,24 +659,6 @@
       "text": "AP reported the US military continues kinetic enforcement of its blockade on Iranian ports, including disabling another ship on November 27, 2026",
       "target": "",
       "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Nov 28, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "Kuwait confirmed a deadly drone incident on November 26, 2026 that killed two Italian technicians at a vital site, with Italy and Kuwait saying the drone was Iranian-made while Tehran denied responsibility",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Nov 28, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "AP Oct. 28, 2026 reported the U.S. is sending a third aircraft carrier and thousands of additional troops to the region amid possible renewed hostilities.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
     }
   ],
   "homelandThreats": [
@@ -753,6 +753,56 @@
   ],
   "developments": [
     {
+      "time": "2026-12-05T17:15:37Z",
+      "text": "<strong>Hezbollah chief vows political campaign to defend group\u2019s \u2018existence\u2019</strong> -- Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-05T15:33:49Z",
+      "text": "<strong>Iran can\u2019t hit US soil, but it can bomb US bases: Araghchi at Doha Forum</strong> -- Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-05T15:20:01Z",
+      "text": "<strong>Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution</strong> -- Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-05T14:15:48Z",
+      "text": "<strong>How are ships getting through Bab al-Mandeb despite Houthi threat?</strong> -- Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-05T12:50:14Z",
+      "text": "<strong>Iran\u2019s influenza outbreak could be deadlier this winter as US siege bites</strong> -- Shortage of vaccines and medication worsens Influenza outbreak. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-05T12:31:31Z",
+      "text": "<strong>Saudi-led coalition launches response as Houthis threaten Riyadh</strong> -- Houthis warn airlines over Saudi airspace as coalition air raids hit the Yemeni capital, Sanaa. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-05T11:55:42Z",
+      "text": "<strong>Eight killed including three foreigners: Can Pakistan protect its mines?</strong> -- Pakistan\u2019s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-05T11:29:30Z",
+      "text": "<strong>US F-16 aircraft downed near Hormuz: What happened and how?</strong> -- Conflicting reports emerge as US F-16 jet crashes near Iranian waters. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-05T18:08:07Z",
+      "text": "<strong>Three foreigners among eight killed in militant attack on Pakistan mine</strong> -- Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2026-12-05T15:11:37Z",
+      "text": "<strong>Fort Hood attacker&#x27;s execution set to go ahead after Supreme Court refused to grant delay</strong> -- Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "time": "2026-12-05T05:28:55Z",
       "text": "<strong>Two people killed and at least 11 wounded in Russian missile attack on Kyiv</strong> -- The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
@@ -801,56 +851,6 @@
       "time": "2026-12-04T16:00:32Z",
       "text": "<strong>How deadly riots in Indonesia&#x27;s Papua region unfolded</strong> -- Police say at least 62 people were killed and more than 50 of them were civilians. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
       "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-04T21:04:24Z",
-      "text": "<strong>Is Hezbollah losing its ability to get what it wants in Lebanon?</strong> -- The government\u2019s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-04T20:05:19Z",
-      "text": "<strong>Iran seeks collective cooperation as it hosts ECO summit months into war</strong> -- Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-04T19:02:19Z",
-      "text": "<strong>She spent millions on her ex-husband and his family - then they brutally killed her</strong> -- The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-05T01:26:01Z",
-      "text": "<strong>US Supreme Court will not stop Fort Hood attacker&#x27;s execution</strong> -- The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-03T19:10:57Z",
-      "text": "<strong>Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack</strong> -- Syrian officials tell Reuters news agency they were killed in a strike by Yemen&#x27;s Houthis, who say they attacked two Saudi bases. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-03T13:51:18Z",
-      "text": "<strong>Race to form new Israeli governing coalition hit by ultimatum</strong> -- Naftali Bennett says he will not join a government that relies on an Arab party&#x27;s support and set tough conditions for ultra-Orthodox Jewish parties to join. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-04T16:59:17Z",
-      "text": "<strong>Beirut protests intensify as Hezbollah weapons case referred to court</strong> -- Beirut protests intensify as Hezbollah weapons case referred to court <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-04T12:38:40Z",
-      "text": "<strong>Grenade attack injures three soldiers in Lebanon amid Hezbollah protests</strong> -- Incident is the latest in a series as confrontation grows between Iran-backed Hezbollah and Lebanese army. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-04T12:27:00Z",
-      "text": "<strong>Bodies of Syrian officers killed in Saudi Arabia return to Damascus</strong> -- The bodies of four Syrian military officers, including the commander of the naval forces, have returned to Syria. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-syrian-officers-killed-saudi-naval-base-bodies-return?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-04T12:02:10Z",
-      "text": "<strong>Why are attacks intensifying in the Strait of Hormuz and what\u2019s next?</strong> -- The escalation in the Strait of Hormuz reflects Iran\u2019s efforts to break the US blockade. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss"
     }
   ],
   "mapMarkers": {
@@ -1213,11 +1213,91 @@
   ],
   "newsFeed": [
     {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "description": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-12-05T18:55:01Z",
+      "tier": 2
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "description": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "time": "2026-12-05T08:10:36Z",
+      "time": "2026-12-05T18:08:07Z",
+      "tier": 2
+    },
+    {
+      "title": "Hezbollah chief vows political campaign to defend group\u2019s \u2018existence\u2019",
+      "description": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-05T17:15:37Z",
+      "tier": 2
+    },
+    {
+      "title": "Iran can\u2019t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+      "description": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-05T15:33:49Z",
+      "tier": 2
+    },
+    {
+      "title": "Iran\u2019s Araghchi says US war goals have failed, urges negotiated solution",
+      "description": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-05T15:20:01Z",
+      "tier": 2
+    },
+    {
+      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+      "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-12-05T15:11:37Z",
+      "tier": 2
+    },
+    {
+      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
+      "description": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen",
+      "link": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-05T14:15:48Z",
+      "tier": 2
+    },
+    {
+      "title": "Iran\u2019s influenza outbreak could be deadlier this winter as US siege bites",
+      "description": "Shortage of vaccines and medication worsens Influenza outbreak.",
+      "link": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-05T12:50:14Z",
+      "tier": 2
+    },
+    {
+      "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
+      "description": "Houthis warn airlines over Saudi airspace as coalition air raids hit the Yemeni capital, Sanaa.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-05T12:31:31Z",
+      "tier": 2
+    },
+    {
+      "title": "Eight killed including three foreigners: Can Pakistan protect its mines?",
+      "description": "Pakistan\u2019s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-05T11:55:42Z",
+      "tier": 2
+    },
+    {
+      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+      "description": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-05T11:29:30Z",
       "tier": 2
     },
     {
@@ -1229,67 +1309,11 @@
       "tier": 2
     },
     {
-      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
-      "description": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
-      "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-05T05:28:55Z",
-      "tier": 2
-    },
-    {
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-      "description": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-05T04:16:28Z",
-      "tier": 2
-    },
-    {
-      "title": "At least 5 killed as fighters take hostages at Pakistani copper-gold mine",
-      "description": "The separatist Balochistan Liberation Front (BLF) has claimed responsibility for the attack.",
-      "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-05T03:10:28Z",
-      "tier": 2
-    },
-    {
-      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz \u2018in good shape\u2019",
-      "description": "Iran says the US fighter jet was downed by friendly fire from another F-16.",
-      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-05T02:14:48Z",
-      "tier": 2
-    },
-    {
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "description": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled  last-minute bid to halt the execution.",
-      "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "time": "2026-12-05T02:00:24Z",
-      "tier": 2
-    },
-    {
-      "title": "Iran war live: Tehran claims another US F-16 downed US jet near Hormuz",
-      "description": "Iran&#039;s military command says data from its air defence systems shows another US F-16 shot down US jet near Hormuz.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-05T00:00:00Z",
-      "tier": 2
-    },
-    {
       "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
       "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
       "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "time": "2026-12-04T19:02:19Z",
-      "tier": 2
-    },
-    {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "description": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "time": "2026-12-04T18:19:52Z",
       "tier": 2
     },
     {
@@ -1309,12 +1333,12 @@
       "tier": 2
     }
   ],
-  "summary": "Confirmed reporting on December 4-5, 2026 showed the war remained active at a lower tempo but still dangerous: AP reported a U.S. F-16 crashed near the Strait of Hormuz and the pilot was rescued, while U.S. officials had not confirmed whether the jet was shot down; AP also reported U.S. forces struck an Iranian sea drone said to be laying mines, and regional leaders at the Doha Forum warned mediation efforts remain stalled. For cumulative figures, the most solid accessible confirmed numbers remain Iran\u2019s official list of 3,038 killed and 25,000 injured cited by the UN fact-finding mission, 7 confirmed U.S. KIA from CENTCOM reporting, and about 16,800 combined U.S.-Israeli targets struck based on official CENTCOM and IDF tallies.",
+  "summary": "Confirmed reporting on December 5, 2026 indicates the U.S.-Iran war remains active but fragmented, with regional leaders at the Doha Forum warning of continued volatility and Iranian officials insisting they retain the right to strike U.S. bases in the region. AP also reported a U.S. F-16 went down near the Strait of Hormuz, underscoring persistent operational risk, while recent AP reporting on the March 1 Port Shuaiba strike renewed attention to U.S. base vulnerability in Kuwait. For cumulative totals, the most recent confirmed figures found were Iran\u2019s government-reported 3,038 killed and 25,000 injured, 11 confirmed U.S. KIA in action from DoW/CENTCOM reporting, 60 Israelis killed, 28 killed in Gulf states, and roughly 18,000 combined U.S.-Israeli strikes/targets based on official U.S. and IDF figures.",
   "briefings": [
     {
       "date": "2026-12-05",
       "day": 280,
-      "summary": "Confirmed reporting on December 4-5, 2026 showed the war remained active at a lower tempo but still dangerous: AP reported a U.S. F-16 crashed near the Strait of Hormuz and the pilot was rescued, while U.S. officials had not confirmed whether the jet was shot down; AP also reported U.S. forces struck an Iranian sea drone said to be laying mines, and regional leaders at the Doha Forum warned mediation efforts remain stalled. For cumulative figures, the most solid accessible confirmed numbers remain Iran\u2019s official list of 3,038 killed and 25,000 injured cited by the UN fact-finding mission, 7 confirmed U.S. KIA from CENTCOM reporting, and about 16,800 combined U.S.-Israeli targets struck based on official CENTCOM and IDF tallies."
+      "summary": "Confirmed reporting on December 5, 2026 indicates the U.S.-Iran war remains active but fragmented, with regional leaders at the Doha Forum warning of continued volatility and Iranian officials insisting they retain the right to strike U.S. bases in the region. AP also reported a U.S. F-16 went down near the Strait of Hormuz, underscoring persistent operational risk, while recent AP reporting on the March 1 Port Shuaiba strike renewed attention to U.S. base vulnerability in Kuwait. For cumulative totals, the most recent confirmed figures found were Iran\u2019s government-reported 3,038 killed and 25,000 injured, 11 confirmed U.S. KIA in action from DoW/CENTCOM reporting, 60 Israelis killed, 28 killed in Gulf states, and roughly 18,000 combined U.S.-Israeli strikes/targets based on official U.S. and IDF figures."
     },
     {
       "date": "2026-12-04",
