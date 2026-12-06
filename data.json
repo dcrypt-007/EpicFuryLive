@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-06T10:24:09Z",
+  "lastUpdated": "2026-12-06T19:16:32Z",
   "dayCount": 281,
   "banner": {
     "strikes": "~12,300",
-    "killed": "3,137+",
-    "cost": "$53.8B+"
+    "killed": "3,372+",
+    "cost": "$53.3B+"
   },
   "humanCost": {
     "iranDeaths": "3,038",
     "iranDeathsNote": "Iranian Ministry of Health reports 1,045+ confirmed deaths from airstrikes, military operations. HRANA (opposition group) estimates up to 7,000 when including indirect casualties and unreported deaths. Trump administration estimates 32,000. Figures remain heavily disputed. Source: CENTCOM, Iranian state media, HRANA, Reuters.",
-    "usKIA": "21",
+    "usKIA": "18",
     "usKIANote": "6 killed in Iranian ballistic missile strike on US operations center in Kuwait, March 2. 47 additional injured in same strike. Source: CENTCOM.",
     "israeliDeaths": "60",
     "israeliDeathsNote": "Including 9 killed in ballistic missile strike on Beit Shemesh, March 1. 2 killed in IED attack in Gaza. Source: IDF spokesperson.",
@@ -17,7 +17,7 @@
     "gulfCasualtiesNote": "Deaths in UAE, Saudi Arabia, Kuwait from Iranian retaliation. Mostly civilian. Source: Official statements, Reuters.",
     "iranWounded": "25,000+",
     "iranWoundedNote": "Iranian Ministry reports 6,000+ injured in airstrikes and military operations. 300+ children hospitalized. Source: Iranian state media, IRC reports.",
-    "civilianDeaths": "1701",
+    "civilianDeaths": "2230",
     "civilianDeathsNote": "Iranian government claims 148+ killed in US-Israeli airstrike on girls' school in southern Iran (Mar 2). US disputes strike was intentional; target claimed to be IRGC facility. Independent verification pending. Source: Iranian state media, Airwars, disputed.",
     "chartData": {
       "dates": [
@@ -47,8 +47,8 @@
     }
   },
   "financialCost": {
-    "totalCost": "$53.8 billion+",
-    "dailyBurnRate": "~$191M/day",
+    "totalCost": "$53.3 billion+",
+    "dailyBurnRate": "~$190M/day",
     "daysOfOps": 281,
     "costModel": {
       "_note": "OpenClaw cost model. 'timeBased' items accumulate cost every day they are active. 'eventBased' items are one-time costs based on quantity \u00d7 unit cost. OpenClaw updates quantities when new data appears in RSS feeds.",
@@ -74,7 +74,7 @@
             "carrier deployed"
           ],
           "lastUpdated": "2026-12-06",
-          "source": "LLM-verified (AP News, Nov. 18, 2026: 'US military returns to 2 aircraft carriers in the Middle East.')"
+          "source": "LLM-verified (AP reported continued operations with US naval blockade and patrols; Washington Post July 27 summary said two aircraft carriers were patrolling nearby after major combat phase. Latest directly sourced count found remains 2: https://www.washingtonpost.com/national-security/2026/07/27/pentagon-relabels-us-casualties-caused-by-iran-amid-scrutiny-wartime-transparency/)"
         },
         {
           "id": "destroyers",
@@ -267,7 +267,7 @@
           "id": "fighter_sorties",
           "category": "Fighter/Attack Sorties",
           "unitCost": 100000,
-          "quantity": 13000,
+          "quantity": 8000,
           "keywords": [
             "sortie",
             "F-35",
@@ -280,7 +280,7 @@
             "strike sortie"
           ],
           "lastUpdated": "2026-12-06",
-          "source": "LLM-verified (CENTCOM Operation Epic Fury fact sheet dated Apr. 1, 2026 lists 'Combat Flights: 13,000+'. This is the latest accessible official cumulative sorties/flight figure found.)"
+          "source": "LLM-verified (CENTCOM Operation Epic Fury fact sheet listed 8,000+ combat flights as of 18 Mar 2026; no newer confirmed official cumulative sortie total found: https://media.defense.gov/2026/Mar/18/2003900300/-1/-1/1/OPERATION-EPIC-FURY-FACT-SHEET-MARCH-18.PDF)"
         },
         {
           "id": "interceptors",
@@ -398,8 +398,8 @@
       },
       {
         "category": "Fighter/Attack Sorties",
-        "detail": "13,000 \u00d7 $100,000 each",
-        "cost": "$1,300,000,000"
+        "detail": "8,000 \u00d7 $100,000 each",
+        "cost": "$800,000,000"
       },
       {
         "category": "Missile Interceptors (SM-3, THAAD, Patriot)",
@@ -435,6 +435,33 @@
     "destroyers": 13
   },
   "threats": [
+    {
+      "date": "Dec 6, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "4-5 Dec 2026: AP and Al Jazeera reported an F-16 went down near the Strait of Hormuz; cause remains under investigation.",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
+    {
+      "date": "Dec 6, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "6 Dec 2026: Al Jazeera liveblog reported six-country diplomacy in Doha urging de-escalation while Iran said multiple tankers had exploded in/near the Strait of Hormuz.",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
+    {
+      "date": "Dec 6, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "6 Dec 2026: AP reported a drone struck a skyscraper in Riyadh, claimed by Iran-backed Houthis, with no injuries reported.",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
     {
       "date": "Dec 6, 2026",
       "severity": "high",
@@ -632,33 +659,6 @@
       "text": "Al Jazeera headline says Iran submitted a 'two-day proposal' to reopen the Strait of Hormuz via Oman mediation, while mine strikes on tankers were also reported.",
       "target": "",
       "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Nov 30, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "AP on Nov. 27 reported the U.S. disabled another merchant ship allegedly trying to breach the naval blockade of Iranian ports.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Nov 30, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "AP/major-source reporting on Nov. 29-30 says Pakistan is sending troops to Saudi Arabia to strengthen defenses against Houthi attacks.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Nov 29, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "Al Jazeera Nov. 7, 2026: Iran said it destroyed a US-made MQ-9 and claimed an MQ-1 was its 16th such aircraft downed since the war began.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
     }
   ],
   "homelandThreats": [
@@ -753,6 +753,56 @@
   ],
   "developments": [
     {
+      "time": "2026-12-06T18:00:11Z",
+      "text": "<strong>Iran grants women motorcycle licences, requires hijab</strong> -- Female officers and instructors to train and test women for new licenses. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-06T16:40:45Z",
+      "text": "<strong>Iran\u2019s ski resort where you can hit the slopes before work</strong> -- Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-06T16:35:09Z",
+      "text": "<strong>Qatar\u2019s PM says partnership with US can\u2019t justify Iranian attacks</strong> -- Qatar\u2019s Prime Minister and Foreign Minister said that \u201chaving a partnership\u201d with the US can\u2019t justify Iranian attacks. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-06T16:31:45Z",
+      "text": "<strong>One killed, 28 wounded in Somalia clashes</strong> -- Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-06T15:49:09Z",
+      "text": "<strong>Iran\u2019s FM: Blockade and sanctions are cost to pay for our sovereignty</strong> -- Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-06T14:53:49Z",
+      "text": "<strong>Mugabe\u2019s Secret Genocide | True Crime Reports</strong> -- Robert Mugabe&amp;#039;s government denied it for years - thousands were killed in Matabeleland. What happened during Gukurahundi? <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-06T13:40:49Z",
+      "text": "<strong>What brought down the US F-16 over Hormuz: Iran or friendly fire?</strong> -- Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-06T13:08:52Z",
+      "text": "<strong>Lebanon on edge as Hezbollah continues \u2018existential\u2019 protests</strong> -- Analysts say Hezbollah views the protests as existential but the security situation is not out of control. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-06T13:02:54Z",
+      "text": "<strong>Australia remembers Bondi shooting victims, almost one year on</strong> -- Nearly a year after attackers killed 15 people, Australia&amp;#039;s spy agency warns of risk of &amp;#039;copycat&amp;#039; attacks. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-06T16:45:33Z",
+      "text": "<strong>New Yorkers march to honour immigrant chef killed in subway attack</strong> -- Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "time": "2026-12-06T06:17:58Z",
       "text": "<strong>Israel says it kills Hamas commander Nafez Sabih in Gaza attack</strong> -- A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
@@ -801,56 +851,6 @@
       "time": "2026-12-04T14:19:25Z",
       "text": "<strong>What we know about deadly accident at Russian nuclear centre</strong> -- Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
       "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-05T23:34:18Z",
-      "text": "<strong>Five oil tankers catch fire in Strait of Hormuz, Iran says</strong> -- IRGC&amp;#039;s naval forces say the vessels were transporting crude oil illicitly and using \u2018unauthorised routes&amp;#039;. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-05T22:16:18Z",
-      "text": "<strong>As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?</strong> -- At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-05T21:37:14Z",
-      "text": "<strong>Al Mayadeen correspondent struck by rubber bullets live on air</strong> -- Al Mayadeen correspondent Abbas Sabbagh was struck by rubber bullets while reporting live from Hezbollah protests <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-05T21:11:39Z",
-      "text": "<strong>Iran\u2019s national identity in the face of the US-Israeli War</strong> -- Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-05T20:31:14Z",
-      "text": "<strong>Hezbollah supporters block roads in protest over disarmament</strong> -- Hezbollah supporters block roads in protest over disarmament <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-05T20:06:41Z",
-      "text": "<strong>Is Iran\u2019s influence weakening in Iraq?</strong> -- Drive for state control of oil and arms rises tension with Tehran. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-05T19:17:39Z",
-      "text": "<strong>Nine killed in Baloch separatist attack on Pakistan mine</strong> -- Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-05T23:09:51Z",
-      "text": "<strong>Three foreigners among eight killed in militant attack on Pakistan mine</strong> -- Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-05T17:15:37Z",
-      "text": "<strong>Hezbollah chief vows political campaign to defend group\u2019s \u2018existence\u2019</strong> -- Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-05T15:33:49Z",
-      "text": "<strong>Iran can\u2019t hit US soil, but it can bomb US bases: Araghchi at Doha Forum</strong> -- Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss"
     }
   ],
   "mapMarkers": {
@@ -1213,19 +1213,107 @@
   ],
   "newsFeed": [
     {
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "description": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "time": "2026-12-06T09:08:08Z",
+      "title": "Iran grants women motorcycle licences, requires hijab",
+      "description": "Female officers and instructors to train and test women for new licenses.",
+      "link": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-06T18:00:11Z",
       "tier": 2
     },
     {
-      "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-      "description": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
-      "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "description": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+      "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-12-06T17:18:08Z",
+      "tier": 2
+    },
+    {
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "description": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-12-06T16:45:42Z",
+      "tier": 2
+    },
+    {
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "description": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-12-06T16:45:33Z",
+      "tier": 2
+    },
+    {
+      "title": "Iran\u2019s ski resort where you can hit the slopes before work",
+      "description": "Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
       "source": "Al Jazeera",
-      "time": "2026-12-06T06:17:58Z",
+      "time": "2026-12-06T16:40:45Z",
+      "tier": 2
+    },
+    {
+      "title": "Qatar\u2019s PM says partnership with US can\u2019t justify Iranian attacks",
+      "description": "Qatar\u2019s Prime Minister and Foreign Minister said that \u201chaving a partnership\u201d with the US can\u2019t justify Iranian attacks.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-06T16:35:09Z",
+      "tier": 2
+    },
+    {
+      "title": "One killed, 28 wounded in Somalia clashes",
+      "description": "Government-backed forces confront fighters loyal to former state president Abdiaziz Hassan Mohamed Laftagareen.",
+      "link": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-06T16:31:45Z",
+      "tier": 2
+    },
+    {
+      "title": "Iran\u2019s FM: Blockade and sanctions are cost to pay for our sovereignty",
+      "description": "Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.",
+      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-06T15:49:09Z",
+      "tier": 2
+    },
+    {
+      "title": "Mugabe\u2019s Secret Genocide | True Crime Reports",
+      "description": "Robert Mugabe&#039;s government denied it for years - thousands were killed in Matabeleland. What happened during Gukurahundi?",
+      "link": "https://www.aljazeera.com/video/true-crime-reports/2026/12/6/mugabes-secret-genocide-true-crime-reports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-06T14:53:49Z",
+      "tier": 2
+    },
+    {
+      "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+      "description": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause.",
+      "link": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-06T13:40:49Z",
+      "tier": 2
+    },
+    {
+      "title": "Lebanon on edge as Hezbollah continues \u2018existential\u2019 protests",
+      "description": "Analysts say Hezbollah views the protests as existential but the security situation is not out of control.",
+      "link": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-06T13:08:52Z",
+      "tier": 2
+    },
+    {
+      "title": "Australia remembers Bondi shooting victims, almost one year on",
+      "description": "Nearly a year after attackers killed 15 people, Australia&#039;s spy agency warns of risk of &#039;copycat&#039; attacks.",
+      "link": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-06T13:02:54Z",
+      "tier": 2
+    },
+    {
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "description": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-12-06T12:17:02Z",
       "tier": 2
     },
     {
@@ -1242,30 +1330,6 @@
       "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "time": "2026-12-06T02:39:16Z",
-      "tier": 2
-    },
-    {
-      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
-      "description": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-06T02:19:56Z",
-      "tier": 2
-    },
-    {
-      "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-      "description": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
-      "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-06T01:04:55Z",
-      "tier": 2
-    },
-    {
-      "title": "Iran war live: Houthi drones destroyed; tankers on fire in Hormuz",
-      "description": "Top diplomats from six countries meet in Doha and call for intensified diplomacy to de-escalate tensions, Riyadh says.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-06T00:00:00Z",
       "tier": 2
     },
     {
@@ -1301,12 +1365,12 @@
       "tier": 2
     }
   ],
-  "summary": "Confirmed reporting on December 5-6, 2026 indicates the U.S.-Iran conflict remains active but lower-intensity, centered on the Strait of Hormuz and regional base defense rather than the early-war mass strike phase. AP reported Iran said five tankers had exploded and the U.S. was investigating an F-16 crash near the strait, while leaders meeting in Doha called for intensified diplomacy. For hard numbers, the latest accessible official CENTCOM fact sheet still shows 12,300+ targets struck and 13,000+ combat flights as of April 1, 2026, while AP\u2019s July 28 Pentagon casualty accounting supports 21 confirmed U.S. military deaths when combining 17 Operation Epic Fury fatalities with 4 later deaths reclassified under 'Overseas Operations.' Recent AP reporting also confirms the U.S. currently has 2 aircraft carriers in the Middle East, but I could not verify newer official cumulative totals for Iranian deaths/wounded, Israeli deaths, Gulf-state deaths, destroyers, personnel, drone units, or specific munitions usage.",
+  "summary": "Confirmed reporting on December 6, 2026 shows the war remains in a low-intensity but dangerous phase: AP reported a Houthi drone strike on a Riyadh office tower with no injuries, while Al Jazeera reported regional diplomats meeting in Doha to push de-escalation and renewed concern over tanker attacks in the Strait of Hormuz. The latest accessible confirmed casualty baselines remain 3,038 Iranian deaths and 25,000 injured from Iran\u2019s government figures cited in September by the UN fact-finding mission, 18 US service members killed per Pentagon-linked reporting, 60 Israelis killed and 28 Gulf-state deaths per Al Jazeera\u2019s August official-figures roundup, while AP on December 6 cited the UN human rights office documenting at least 2,230 civilian deaths in Iran through the end of October.",
   "briefings": [
     {
       "date": "2026-12-06",
       "day": 281,
-      "summary": "Confirmed reporting on December 5-6, 2026 indicates the U.S.-Iran conflict remains active but lower-intensity, centered on the Strait of Hormuz and regional base defense rather than the early-war mass strike phase. AP reported Iran said five tankers had exploded and the U.S. was investigating an F-16 crash near the strait, while leaders meeting in Doha called for intensified diplomacy. For hard numbers, the latest accessible official CENTCOM fact sheet still shows 12,300+ targets struck and 13,000+ combat flights as of April 1, 2026, while AP\u2019s July 28 Pentagon casualty accounting supports 21 confirmed U.S. military deaths when combining 17 Operation Epic Fury fatalities with 4 later deaths reclassified under 'Overseas Operations.' Recent AP reporting also confirms the U.S. currently has 2 aircraft carriers in the Middle East, but I could not verify newer official cumulative totals for Iranian deaths/wounded, Israeli deaths, Gulf-state deaths, destroyers, personnel, drone units, or specific munitions usage."
+      "summary": "Confirmed reporting on December 6, 2026 shows the war remains in a low-intensity but dangerous phase: AP reported a Houthi drone strike on a Riyadh office tower with no injuries, while Al Jazeera reported regional diplomats meeting in Doha to push de-escalation and renewed concern over tanker attacks in the Strait of Hormuz. The latest accessible confirmed casualty baselines remain 3,038 Iranian deaths and 25,000 injured from Iran\u2019s government figures cited in September by the UN fact-finding mission, 18 US service members killed per Pentagon-linked reporting, 60 Israelis killed and 28 Gulf-state deaths per Al Jazeera\u2019s August official-figures roundup, while AP on December 6 cited the UN human rights office documenting at least 2,230 civilian deaths in Iran through the end of October."
     },
     {
       "date": "2026-12-05",
