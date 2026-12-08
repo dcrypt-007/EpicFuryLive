@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-08T02:01:00Z",
+  "lastUpdated": "2026-12-08T13:14:22Z",
   "dayCount": 283,
   "banner": {
-    "strikes": "~12,300",
-    "killed": "3,633+",
-    "cost": "$54.1B+"
+    "strikes": "~13,500",
+    "killed": "3,575+",
+    "cost": "$55.3B+"
   },
   "humanCost": {
-    "iranDeaths": "3,527",
+    "iranDeaths": "3,468",
     "iranDeathsNote": "Iranian Ministry of Health reports 1,045+ confirmed deaths from airstrikes, military operations. HRANA (opposition group) estimates up to 7,000 when including indirect casualties and unreported deaths. Trump administration estimates 32,000. Figures remain heavily disputed. Source: CENTCOM, Iranian state media, HRANA, Reuters.",
     "usKIA": "18",
     "usKIANote": "6 killed in Iranian ballistic missile strike on US operations center in Kuwait, March 2. 47 additional injured in same strike. Source: CENTCOM.",
     "israeliDeaths": "60",
     "israeliDeathsNote": "Including 9 killed in ballistic missile strike on Beit Shemesh, March 1. 2 killed in IED attack in Gaza. Source: IDF spokesperson.",
-    "gulfCasualties": "28",
+    "gulfCasualties": "29",
     "gulfCasualtiesNote": "Deaths in UAE, Saudi Arabia, Kuwait from Iranian retaliation. Mostly civilian. Source: Official statements, Reuters.",
     "iranWounded": "26,500+",
     "iranWoundedNote": "Iranian Ministry reports 6,000+ injured in airstrikes and military operations. 300+ children hospitalized. Source: Iranian state media, IRC reports.",
@@ -47,8 +47,8 @@
     }
   },
   "financialCost": {
-    "totalCost": "$54.1 billion+",
-    "dailyBurnRate": "~$191M/day",
+    "totalCost": "$55.3 billion+",
+    "dailyBurnRate": "~$195M/day",
     "daysOfOps": 283,
     "costModel": {
       "_note": "OpenClaw cost model. 'timeBased' items accumulate cost every day they are active. 'eventBased' items are one-time costs based on quantity \u00d7 unit cost. OpenClaw updates quantities when new data appears in RSS feeds.",
@@ -74,7 +74,7 @@
             "carrier deployed"
           ],
           "lastUpdated": "2026-12-08",
-          "source": "LLM-verified (U.S. Navy Shipbuilding Plan (May 2026) states 'Two carrier strike groups' deployed naval forces supported Operation Epic Fury; no newer confirmed public count found)"
+          "source": "LLM-verified (Lead IG Report to Congress states two carrier strike groups supported OEF throughout the quarter: https://operationnels.com/wp-content/uploads/2026/10/OEF_Q3_JUN2026_FINAL_508-SECURE.pdf)"
         },
         {
           "id": "destroyers",
@@ -107,8 +107,8 @@
             "soldiers deployed",
             "marines deployed"
           ],
-          "lastUpdated": "2026-12-07",
-          "source": "LLM-verified (CENTCOM public release, July 16, 2026: more than 50,000 U.S. service members are operating across the Middle East.)"
+          "lastUpdated": "2026-12-08",
+          "source": "LLM-verified (CENTCOM force level cited as 'more than 50,000' in Lead IG Report and Al Jazeera Oct. 29 citing CENTCOM; exact current total not specified: https://operationnels.com/wp-content/uploads/2026/10/OEF_Q3_JUN2026_FINAL_508-SECURE.pdf)"
         },
         {
           "id": "intel_cyber",
@@ -267,7 +267,7 @@
           "id": "fighter_sorties",
           "category": "Fighter/Attack Sorties",
           "unitCost": 100000,
-          "quantity": 13000,
+          "quantity": 25000,
           "keywords": [
             "sortie",
             "F-35",
@@ -280,7 +280,7 @@
             "strike sortie"
           ],
           "lastUpdated": "2026-12-08",
-          "source": "LLM-verified (CENTCOM Operation Epic Fury Fact Sheet, April 1, 2026: 'Combat Flights: 13,000+')"
+          "source": "LLM-verified (USCENTCOM reported approximately 36,000 combat sorties in Lead IG Report to Congress: https://operationnels.com/wp-content/uploads/2026/10/OEF_Q3_JUN2026_FINAL_508-SECURE.pdf)"
         },
         {
           "id": "interceptors",
@@ -398,8 +398,8 @@
       },
       {
         "category": "Fighter/Attack Sorties",
-        "detail": "13,000 \u00d7 $100,000 each",
-        "cost": "$1,300,000,000"
+        "detail": "25,000 \u00d7 $100,000 each",
+        "cost": "$2,500,000,000"
       },
       {
         "category": "Missile Interceptors (SM-3, THAAD, Patriot)",
@@ -435,6 +435,33 @@
     "destroyers": 13
   },
   "threats": [
+    {
+      "date": "Dec 8, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "AP on December 4 reported a US F-16 went down over the Strait of Hormuz, underscoring ongoing operational risk even as major combat has subsided.",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
+    {
+      "date": "Dec 8, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "AP on December 7-8 reported new mine attacks on tankers in the Strait of Hormuz and continued maritime insecurity in the Gulf.",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
+    {
+      "date": "Dec 8, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "AP on December 2 and December 4 reported Army findings that an Iranian drone strike at Port Shuaiba, Kuwait on March 1 killed six US soldiers and wounded 35, highlighting continuing base-defense vulnerabilities.",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
     {
       "date": "Dec 7, 2026",
       "severity": "high",
@@ -632,33 +659,6 @@
       "text": "International Maritime Organization-confirmed ship attacks in and around the Strait of Hormuz reached at least 150 by Dec. 2, 2026.",
       "target": "",
       "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Dec 3, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "TIME reported today that U.S. strikes on Iranian air-defense and cruise-missile sites near the Strait of Hormuz have continued nearly every other day over the past 10 days, indicating renewed attritional exchanges despite earlier claims of calm.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Dec 3, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "AP and other reports indicate continued Houthi attacks on Saudi targets, with claims of additional Saudi troop casualties and missile/debris incidents in Riyadh.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Dec 3, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "AP reported today that Houthi-linked attacks killed four Syrian officers during a joint naval exercise in Saudi Arabia, showing the regional spillover remains active.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
     }
   ],
   "homelandThreats": [
@@ -753,6 +753,56 @@
   ],
   "developments": [
     {
+      "time": "2026-12-08T12:16:23Z",
+      "text": "<strong>Qatar condemns Iran\u2019s attacks on gas carrier \u2018Umm Slal\u2019</strong> -- Attacks on tankers in the Gulf have escalated as efforts to end the war continue. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-08T08:00:47Z",
+      "text": "<strong>Afghanistan says at least three soldiers killed in Pakistani strike</strong> -- A Pakistani air strike in Afghanistan\u2019s Nimroz province on Monday has killed at least three soldiers, Kabul says. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-08T07:51:31Z",
+      "text": "<strong>Indonesia evacuates more than 3,600 from riot-hit city in Papua</strong> -- More than 60 people were killed when student protests turned violent last week. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-08T06:38:08Z",
+      "text": "<strong>California sentences Park Fire arsonist to 34 years to life in prison</strong> -- Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-08T10:17:17Z",
+      "text": "<strong>Nvidia made &#x27;non-public&#x27; agreement with China, top lawyer tells Congress</strong> -- Nvidia&#x27;s general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2026-12-08T11:15:45Z",
+      "text": "<strong>Ethiopian athlete Frehiwot Gesese found killed at home</strong> -- Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2026-12-08T02:28:45Z",
+      "text": "<strong>Indigenous deaths in custody jump to record level in Australia</strong> -- Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2026-12-06T22:51:59Z",
+      "text": "<strong>What hurdles remain for Eisenkot to become Israel&#x27;s next PM?</strong> -- Gadi Eisenkot told Israel&#x27;s President Isaac Herzog he is ready to form a government. The BBC&#x27;s Jon Donnison explains what hurdles remain. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2026-12-06T02:39:16Z",
+      "text": "<strong>BBC speaks to journalist who witnessed Fort Hood firing squad execution</strong> -- Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "time": "2026-12-07T19:41:02Z",
+      "text": "<strong>Israel is on the verge of a new government. What next?</strong> -- Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "time": "2026-12-08T00:00:00Z",
       "text": "<strong>Iran war live: Tehran wants a \u2018real peace\u2019 deal; missile downed over Riyadh</strong> -- Iran&amp;#039;s top diplomat calls for a deal that ensures &amp;#039;real peace&amp;#039; and warns the country is prepared to fight back hard. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
@@ -798,59 +848,9 @@
       "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "time": "2026-12-06T22:51:59Z",
-      "text": "<strong>What hurdles remain for Eisenkot to become Israel&#x27;s next PM?</strong> -- Gadi Eisenkot told Israel&#x27;s President Isaac Herzog he is ready to form a government. The BBC&#x27;s Jon Donnison explains what hurdles remain. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "time": "2026-12-07T10:02:39Z",
       "text": "<strong>Israeli air strike in Gaza kills at least two Palestinians</strong> -- Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing &amp;#039;ceasefire&amp;#039; agreement. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-07T05:04:59Z",
-      "text": "<strong>German court to deliver verdict in \u2018White Tiger\u2019 online child abuse case</strong> -- German-Iranian man, 22, is accused of committing 204 criminal offences online, including one murder. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/7/german-court-to-deliver-verdict-in-white-tiger-online-child-abuse-case?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-07T09:34:52Z",
-      "text": "<strong>Eisenkot says he has formed a government to replace Netanyahu as Israeli PM</strong> -- The former military chief said he had no choice but to form an &quot;emergency government&quot; before continuing negotiations to broaden his coalition. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-07T09:27:38Z",
-      "text": "<strong>New Yorkers march to honour immigrant chef killed in subway attack</strong> -- Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-06T17:18:08Z",
-      "text": "<strong>Dozens killed in attacks in Nigerian plateau, local group says</strong> -- Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-06T03:21:21Z",
-      "text": "<strong>Three foreigners among eight killed in militant attack on Pakistan mine</strong> -- Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-06T02:39:16Z",
-      "text": "<strong>BBC speaks to journalist who witnessed Fort Hood firing squad execution</strong> -- Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-07T00:40:11Z",
-      "text": "<strong>US military launches another boat strike in Caribbean Sea, killing two</strong> -- The death toll from Donald Trump&amp;#039;s boat-strike campaign has risen to more than 250 since its launch in September 2025. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-07T00:00:00Z",
-      "text": "<strong>Iran war live: US says F-16 downed near Hormuz hit by another US aircraft</strong> -- US military says the fighter jet was shot down due to &amp;#039;incorrect targeting&amp;#039; by another US aircraft. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-06T23:36:49Z",
-      "text": "<strong>US says F-16 likely downed by \u2018incorrect targeting\u2019 near Iran</strong> -- A preliminary US assessment supports Iran&amp;#039;s claim that another US aircraft targeted the fighter jet. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss"
     }
   ],
   "mapMarkers": {
@@ -1213,75 +1213,67 @@
   ],
   "newsFeed": [
     {
-      "title": "Iran war live: Tehran wants a \u2018real peace\u2019 deal; missile downed over Riyadh",
-      "description": "Iran&#039;s top diplomat calls for a deal that ensures &#039;real peace&#039; and warns the country is prepared to fight back hard.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+      "title": "Qatar condemns Iran\u2019s attacks on gas carrier \u2018Umm Slal\u2019",
+      "description": "Attacks on tankers in the Gulf have escalated as efforts to end the war continue.",
+      "link": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss",
       "source": "Al Jazeera",
-      "time": "2026-12-08T00:00:00Z",
+      "time": "2026-12-08T12:16:23Z",
       "tier": 2
     },
     {
-      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-      "description": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
-      "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-07T22:59:50Z",
-      "tier": 2
-    },
-    {
-      "title": "Lebanese army fires tear gas at Hezbollah supporters",
-      "description": "The Lebanese army fired tear gas at protesters in Martyrs\u2019 Square after they blocked a road.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-07T22:06:12Z",
-      "tier": 2
-    },
-    {
-      "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-      "description": "A political and legal battle is playing out on the streets of Beirut as Lebanon seeks to end Hezbollah&#039;s influence.",
-      "link": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-07T21:11:38Z",
-      "tier": 2
-    },
-    {
-      "title": "Dozens reported killed in second day of clashes in Somalia",
-      "description": "Heavy fighting in southwestern Somalia has killed at least 20 people, although reports of casualty figures vary widely.",
-      "link": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-07T19:13:29Z",
-      "tier": 2
-    },
-    {
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "description": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "description": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "time": "2026-12-07T15:21:07Z",
+      "time": "2026-12-08T11:15:45Z",
       "tier": 2
     },
     {
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "description": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "description": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "time": "2026-12-07T13:10:26Z",
+      "time": "2026-12-08T10:17:17Z",
       "tier": 2
     },
     {
-      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-      "description": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-      "link": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "time": "2026-12-07T11:11:22Z",
+      "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+      "description": "A Pakistani air strike in Afghanistan\u2019s Nimroz province on Monday has killed at least three soldiers, Kabul says.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-08T08:00:47Z",
       "tier": 2
     },
     {
-      "title": "Warning ticket prices will rise if more budget airlines collapse",
-      "description": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict.",
-      "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+      "description": "More than 60 people were killed when student protests turned violent last week.",
+      "link": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-08T07:51:31Z",
+      "tier": 2
+    },
+    {
+      "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+      "description": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law.",
+      "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-08T06:38:08Z",
+      "tier": 2
+    },
+    {
+      "title": "Indigenous deaths in custody jump to record level in Australia",
+      "description": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
+      "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "time": "2026-12-07T09:09:20Z",
+      "time": "2026-12-08T02:28:45Z",
+      "tier": 2
+    },
+    {
+      "title": "Israel is on the verge of a new government. What next?",
+      "description": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-12-07T19:41:02Z",
       "tier": 2
     },
     {
@@ -1293,14 +1285,6 @@
       "tier": 2
     },
     {
-      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
-      "description": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
-      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "time": "2026-12-06T16:45:42Z",
-      "tier": 2
-    },
-    {
       "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
       "description": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
       "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
@@ -1309,12 +1293,12 @@
       "tier": 2
     }
   ],
-  "summary": "Confirmed reporting available today points to continued regional spillover rather than a clearly updated official casualty ledger: Al Jazeera\u2019s latest compiled war figures still show 3,527 deaths in Iran, 18 US service members killed, 60 Israelis killed and 28 deaths in Gulf states, while CENTCOM\u2019s latest accessible public operation fact sheet still lists 12,300+ targets struck and 13,000+ combat flights. Today\u2019s reporting from Al Jazeera and AP indicates persistent danger around Riyadh and the Strait of Hormuz, underscoring that missile, drone and maritime threats remain active even as Tehran publicly says it wants a 'real peace' deal.",
+  "summary": "Confirmed reporting available today did not yield newer official cumulative totals for most core war counters beyond figures already public from mid-2026 to late October. The strongest currently accessible named-source numbers remain 3,468 Iranian deaths and more than 26,500 wounded from Iran\u2019s Ministry of Health via Al Jazeera\u2019s June 10 tracker; 18 publicly acknowledged US service-member fatalities per Pentagon reporting cited by Al Jazeera on October 29; 60 Israeli deaths per Al Jazeera\u2019s August 28 six-month summary; 29 Gulf-state deaths per Al Jazeera\u2019s June 7 tally; and approximately 13,500 targets struck plus about 36,000 combat sorties from the Lead IG congressional report. Today\u2019s confirmed developments center on renewed Gulf maritime danger, with AP and Al Jazeera headline reporting describing fresh tanker attacks in the Strait of Hormuz, while AP\u2019s recent reporting also highlighted unresolved vulnerabilities in US force protection after the March 1 Kuwaiti drone strike.",
   "briefings": [
     {
       "date": "2026-12-08",
       "day": 283,
-      "summary": "Confirmed reporting available today points to continued regional spillover rather than a clearly updated official casualty ledger: Al Jazeera\u2019s latest compiled war figures still show 3,527 deaths in Iran, 18 US service members killed, 60 Israelis killed and 28 deaths in Gulf states, while CENTCOM\u2019s latest accessible public operation fact sheet still lists 12,300+ targets struck and 13,000+ combat flights. Today\u2019s reporting from Al Jazeera and AP indicates persistent danger around Riyadh and the Strait of Hormuz, underscoring that missile, drone and maritime threats remain active even as Tehran publicly says it wants a 'real peace' deal."
+      "summary": "Confirmed reporting available today did not yield newer official cumulative totals for most core war counters beyond figures already public from mid-2026 to late October. The strongest currently accessible named-source numbers remain 3,468 Iranian deaths and more than 26,500 wounded from Iran\u2019s Ministry of Health via Al Jazeera\u2019s June 10 tracker; 18 publicly acknowledged US service-member fatalities per Pentagon reporting cited by Al Jazeera on October 29; 60 Israeli deaths per Al Jazeera\u2019s August 28 six-month summary; 29 Gulf-state deaths per Al Jazeera\u2019s June 7 tally; and approximately 13,500 targets struck plus about 36,000 combat sorties from the Lead IG congressional report. Today\u2019s confirmed developments center on renewed Gulf maritime danger, with AP and Al Jazeera headline reporting describing fresh tanker attacks in the Strait of Hormuz, while AP\u2019s recent reporting also highlighted unresolved vulnerabilities in US force protection after the March 1 Kuwaiti drone strike."
     },
     {
       "date": "2026-12-07",
