@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-18T09:38:13Z",
+  "lastUpdated": "2026-12-18T16:15:03Z",
   "dayCount": 293,
   "banner": {
-    "strikes": "~18,000",
-    "killed": "3,824+",
-    "cost": "$54.6B+"
+    "strikes": "~1,450",
+    "killed": "3,633+",
+    "cost": "$57.5B+"
   },
   "humanCost": {
-    "iranDeaths": "3,753",
+    "iranDeaths": "3,527",
     "iranDeathsNote": "Iranian Ministry of Health reports 1,045+ confirmed deaths from airstrikes, military operations. HRANA (opposition group) estimates up to 7,000 when including indirect casualties and unreported deaths. Trump administration estimates 32,000. Figures remain heavily disputed. Source: CENTCOM, Iranian state media, HRANA, Reuters.",
-    "usKIA": "6",
+    "usKIA": "18",
     "usKIANote": "6 killed in Iranian ballistic missile strike on US operations center in Kuwait, March 2. 47 additional injured in same strike. Source: CENTCOM.",
-    "israeliDeaths": "36",
+    "israeliDeaths": "60",
     "israeliDeathsNote": "Including 9 killed in ballistic missile strike on Beit Shemesh, March 1. 2 killed in IED attack in Gaza. Source: IDF spokesperson.",
     "gulfCasualties": "28",
     "gulfCasualtiesNote": "Deaths in UAE, Saudi Arabia, Kuwait from Iranian retaliation. Mostly civilian. Source: Official statements, Reuters.",
-    "iranWounded": "40,000+",
+    "iranWounded": "26,500+",
     "iranWoundedNote": "Iranian Ministry reports 6,000+ injured in airstrikes and military operations. 300+ children hospitalized. Source: Iranian state media, IRC reports.",
     "civilianDeaths": "1701",
     "civilianDeathsNote": "Iranian government claims 148+ killed in US-Israeli airstrike on girls' school in southern Iran (Mar 2). US disputes strike was intentional; target claimed to be IRGC facility. Independent verification pending. Source: Iranian state media, Airwars, disputed.",
@@ -47,8 +47,8 @@
     }
   },
   "financialCost": {
-    "totalCost": "$54.6 billion+",
-    "dailyBurnRate": "~$186M/day",
+    "totalCost": "$57.5 billion+",
+    "dailyBurnRate": "~$196M/day",
     "daysOfOps": 293,
     "costModel": {
       "_note": "OpenClaw cost model. 'timeBased' items accumulate cost every day they are active. 'eventBased' items are one-time costs based on quantity \u00d7 unit cost. OpenClaw updates quantities when new data appears in RSS feeds.",
@@ -57,7 +57,7 @@
           "id": "carrier_ops",
           "category": "Carrier Strike Groups",
           "unitCostPerDay": 7000000,
-          "quantity": 1,
+          "quantity": 3,
           "activeStartDate": "2026-02-28",
           "activeEndDate": null,
           "keywords": [
@@ -74,7 +74,7 @@
             "carrier deployed"
           ],
           "lastUpdated": "2026-12-18",
-          "source": "LLM-verified (Current value not clearly confirmed in accessible official Dec. 2026 source; left from latest explicit official evidence showing carrier presence only as singular ongoing deployment context is insufficient for exact current count)"
+          "source": "LLM-verified (AP News, Oct. 1, 2026 'Third aircraft carrier and thousands of troops head to Mideast as Trump weighs new Iran strikes' said three carriers could be in the region by end of October; no newer authoritative count located)"
         },
         {
           "id": "destroyers",
@@ -267,7 +267,7 @@
           "id": "fighter_sorties",
           "category": "Fighter/Attack Sorties",
           "unitCost": 100000,
-          "quantity": 25000,
+          "quantity": 13000,
           "keywords": [
             "sortie",
             "F-35",
@@ -280,7 +280,7 @@
             "strike sortie"
           ],
           "lastUpdated": "2026-12-18",
-          "source": "LLM-verified (USCENTCOM reported approximately 36,000 combat sorties during major combat operations between Feb. 28 and Apr. 7, 2026 (Lead IG report to Congress, Apr. 1-Jun. 30, 2026); this is combat sorties overall, not fighter-only, but no fighter-only confirmed cumulative total found)"
+          "source": "LLM-verified (CENTCOM Operation Epic Fury Fact Sheet, April 1, 2026, listed 13,000+ combat flights; no newer official cumulative fighter/attack sortie total found)"
         },
         {
           "id": "interceptors",
@@ -328,8 +328,8 @@
     "breakdown": [
       {
         "category": "Carrier Strike Groups",
-        "detail": "$7,000,000/day \u00d7 293 days",
-        "cost": "$2,051,000,000"
+        "detail": "3 \u00d7 $7,000,000/day \u00d7 293 days",
+        "cost": "$6,153,000,000"
       },
       {
         "category": "Destroyers & Escorts",
@@ -398,8 +398,8 @@
       },
       {
         "category": "Fighter/Attack Sorties",
-        "detail": "25,000 \u00d7 $100,000 each",
-        "cost": "$2,500,000,000"
+        "detail": "13,000 \u00d7 $100,000 each",
+        "cost": "$1,300,000,000"
       },
       {
         "category": "Missile Interceptors (SM-3, THAAD, Patriot)",
@@ -435,6 +435,24 @@
     "destroyers": 13
   },
   "threats": [
+    {
+      "date": "Dec 18, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "AP on Dec. 17/18 reporting indicates continued regional shipping-security concerns and ongoing pressure around Gulf maritime routes",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
+    {
+      "date": "Dec 18, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "AP on Dec. 14 reported Iran claimed responsibility for a drone attack on Ali Al Salem Air Base in Kuwait used by U.S. forces",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
     {
       "date": "Dec 18, 2026",
       "severity": "high",
@@ -641,24 +659,6 @@
       "text": "Lead IG report says U.S. operations shifted to a defensive/deterrent posture focused on Strait of Hormuz security, but U.S. strikes resumed on July 8, 2026 after the June 17 ceasefire collapsed.",
       "target": "",
       "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Dec 13, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "Al Jazeera and AP reporting indicate continued Houthi missile/drone attacks against Saudi Arabia, showing ongoing regional spillover beyond Iran itself.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Dec 13, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "Al Jazeera live blog on December 13, 2026 reports Iran says it has rebuilt air defenses.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
     }
   ],
   "homelandThreats": [
@@ -753,6 +753,51 @@
   ],
   "developments": [
     {
+      "time": "2026-12-18T15:33:47Z",
+      "text": "<strong>WHO chief urges end to conflict complicating Congo\u2019s bid to beat Ebola</strong> -- Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-18T14:22:23Z",
+      "text": "<strong>Garbage piles up in Beirut amid Hezbollah protests</strong> -- Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-18T13:45:57Z",
+      "text": "<strong>Israel strike on peacekeepers in Syria: What the investigation shows so far</strong> -- Syria has pushed back on claims that the strike was a &amp;#039;mistake&amp;#039;, pointing to hundreds of recent Israeli incursions. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-18T13:38:16Z",
+      "text": "<strong>Why Iran is demanding compensation from five Arab countries over Iran war</strong> -- Tehran has also warned it will act against any country supporting the US naval blockade of its ports. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-18T11:31:50Z",
+      "text": "<strong>\u2018No armed factions\u2019 says Iraqi PM in former Kataib Hezbollah stronghold</strong> -- PM Ali al-Zaidi has cracked down on Iran-backed group in a bid to assert Iraqi government control. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-18T10:56:28Z",
+      "text": "<strong>Iraqi forces take control of former Kataib Hezbollah stronghold</strong> -- Iraqi forces take control of former Kataib Hezbollah stronghold <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-18T10:35:35Z",
+      "text": "<strong>How long can US hold out in Hormuz as Iran pushes back against blockade?</strong> -- A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-18T10:34:43Z",
+      "text": "<strong>Ukraine strikes key bridge that connects Russia with Crimea</strong> -- Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-18T08:22:27Z",
+      "text": "<strong>Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says</strong> -- The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
+      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "time": "2026-12-18T07:57:35Z",
       "text": "<strong>Qatar continuing mediation efforts between US and Iran, prime minister says</strong> -- Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss"
@@ -776,11 +821,6 @@
       "time": "2026-12-18T05:37:03Z",
       "text": "<strong>Hundreds left homeless by deadly flooding in Tanzania\u2019s Dar es Salaam</strong> -- Heavy rains have killed people and left hundreds homeless in Tanzania\u2019s largest city, Dar es Salaam. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-18T08:22:27Z",
-      "text": "<strong>Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says</strong> -- The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
     },
     {
       "time": "2026-12-18T01:28:51Z",
@@ -811,46 +851,6 @@
       "time": "2026-12-17T19:44:09Z",
       "text": "<strong>Iran attacks most tankers in single day since start of war</strong> -- Six \u200bof the eight tankers struck across the Gulf were carrying crude oil. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-17T20:51:07Z",
-      "text": "<strong>At least 13 killed by mudslide in Peruvian Andes</strong> -- Excessive rain exacerbated by El Ni\u00f1o caused the landslip that buried houses in a three-storey torrent of mud and rocks. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-17T18:07:28Z",
-      "text": "<strong>Dozens of Kataib Hezbollah fighters leave Iraq stronghold</strong> -- Iraq\u2019s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-17T17:37:09Z",
-      "text": "<strong>Strike on UN peacekeepers: Why are Israeli troops in Syria?</strong> -- An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-17T15:55:52Z",
-      "text": "<strong>Israel&#x27;s new government condemned for advancing plans for 3,000 settler homes</strong> -- Palestinians and Israeli peace groups criticise Israel&#x27;s new defence minister, who says the government is &quot;committed to strengthening settlements\u201d. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-17T15:43:36Z",
-      "text": "<strong>What could Iran\u2019s \u2018new phase\u2019 for the Strait of Hormuz look like?</strong> -- Iran&amp;#039;s &amp;#039;new phase&amp;#039; hints at a strategic shift in managing maritime tensions in the oil-rich Gulf region. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-17T14:47:50Z",
-      "text": "<strong>US Air Force officer first to be discharged for opposing Iran war</strong> -- An Air Force officer has become the first known US service member to be honourably discharged for opposing the Iran war. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/us-air-force-officer-first-to-be-discharged-for-opposing-iran-war?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-17T14:31:47Z",
-      "text": "<strong>Kataib Hezbollah fighters leave central Iraq after order</strong> -- Kataib Hezbollah fighters leave central Iraq after order <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/kataib-hezbollah-fighters-leave-central-iraq-after-order?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-17T12:30:24Z",
-      "text": "<strong>Russian strikes kill 8 in Ukraine as EU responds with new sanctions</strong> -- Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss"
     }
   ],
   "mapMarkers": {
@@ -1213,60 +1213,84 @@
   ],
   "newsFeed": [
     {
+      "title": "WHO chief urges end to conflict complicating Congo\u2019s bid to beat Ebola",
+      "description": "Attacks on health centres and displacement hinder efforts to contain outbreak, which has killed more than 6,600 people.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-18T15:33:47Z",
+      "tier": 2
+    },
+    {
+      "title": "Garbage piles up in Beirut amid Hezbollah protests",
+      "description": "Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-18T14:22:23Z",
+      "tier": 2
+    },
+    {
+      "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+      "description": "Syria has pushed back on claims that the strike was a &#039;mistake&#039;, pointing to hundreds of recent Israeli incursions.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-18T13:45:57Z",
+      "tier": 2
+    },
+    {
+      "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+      "description": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-18T13:38:16Z",
+      "tier": 2
+    },
+    {
+      "title": "\u2018No armed factions\u2019 says Iraqi PM in former Kataib Hezbollah stronghold",
+      "description": "PM Ali al-Zaidi has cracked down on Iran-backed group in a bid to assert Iraqi government control.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-18T11:31:50Z",
+      "tier": 2
+    },
+    {
+      "title": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+      "description": "Iraqi forces take control of former Kataib Hezbollah stronghold",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/iraqi-forces-take-control-of-former-kataib-hezbollah-stronghold?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-18T10:56:28Z",
+      "tier": 2
+    },
+    {
+      "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+      "description": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-18T10:35:35Z",
+      "tier": 2
+    },
+    {
+      "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+      "description": "Kerch Bridge hit again as Russia says military air defences intercepted 341 Ukrainian drones overnight.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-18T10:34:43Z",
+      "tier": 2
+    },
+    {
       "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
       "description": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
       "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "time": "2026-12-18T08:22:27Z",
       "tier": 2
-    },
-    {
-      "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
-      "description": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-18T07:57:35Z",
-      "tier": 2
-    },
-    {
-      "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
-      "description": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-18T07:49:13Z",
-      "tier": 2
-    },
-    {
-      "title": "Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes",
-      "description": "Los Blancos joined Barcelona, Atletico Madrid and defending champions Real Sociedad in the last 16 of the Spanish Cup.",
-      "link": "https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-18T07:31:21Z",
-      "tier": 2
-    },
-    {
-      "title": "US military strike on boat in the Caribbean kills three people",
-      "description": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-18T07:23:53Z",
-      "tier": 2
-    },
-    {
-      "title": "Hundreds left homeless by deadly flooding in Tanzania\u2019s Dar es Salaam",
-      "description": "Heavy rains have killed people and left hundreds homeless in Tanzania\u2019s largest city, Dar es Salaam.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/hundreds-left-homeless-by-deadly-flooding-in-tanzanias-dar-es-salaam?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-18T05:37:03Z",
-      "tier": 2
     }
   ],
-  "summary": "Confirmed reporting available today shows no change to the Pentagon\u2019s official Operation Epic Fury KIA total, which remains 6 U.S. troops killed in action in DCAS data dated December 16, 2026. The most up-to-date clearly sourced Iranian official casualty figure found remains 3,753 dead and about 40,000 wounded, while the latest accessible official Israeli fatality figure tied specifically to the 2026 Iran war is 36 civilians from Israel\u2019s National Insurance Institute. On the military side, the strongest official cumulative strike data still comes from prior briefings: USCENTCOM said U.S. forces struck about 13,500 targets and flew about 36,000 combat sorties during the main campaign, while the IDF says Israel struck about 4,500 targets in Iran. Current deployment and weapons-expended totals for carriers, destroyers, personnel, drones, Tomahawks, JDAMs, JASSMs, SDBs, B-2 sorties, MOPs, fighter-only sorties, and interceptor launches could not be confirmed from named accessible sources today.",
+  "summary": "Confirmed reporting remains sparse and often outdated for many operational metrics. The clearest current casualty figures found are Al Jazeera's August 28 compilation of latest official figures showing 3,527 killed in Iran, 60 Israelis killed, and 28 killed in Gulf states, while AP's latest Pentagon-based cost report says 18 U.S. service members have been killed in direct conflict-related incidents and 21 in the broader official tally. Recent AP reporting on December 14 also confirms Iran claimed a new drone attack on Ali Al Salem Air Base in Kuwait, underscoring that Gulf-base threats and maritime-security tensions remain active even as many detailed U.S. force and weapons-use totals are no longer publicly released.",
   "briefings": [
     {
       "date": "2026-12-18",
       "day": 293,
-      "summary": "Confirmed reporting available today shows no change to the Pentagon\u2019s official Operation Epic Fury KIA total, which remains 6 U.S. troops killed in action in DCAS data dated December 16, 2026. The most up-to-date clearly sourced Iranian official casualty figure found remains 3,753 dead and about 40,000 wounded, while the latest accessible official Israeli fatality figure tied specifically to the 2026 Iran war is 36 civilians from Israel\u2019s National Insurance Institute. On the military side, the strongest official cumulative strike data still comes from prior briefings: USCENTCOM said U.S. forces struck about 13,500 targets and flew about 36,000 combat sorties during the main campaign, while the IDF says Israel struck about 4,500 targets in Iran. Current deployment and weapons-expended totals for carriers, destroyers, personnel, drones, Tomahawks, JDAMs, JASSMs, SDBs, B-2 sorties, MOPs, fighter-only sorties, and interceptor launches could not be confirmed from named accessible sources today."
+      "summary": "Confirmed reporting remains sparse and often outdated for many operational metrics. The clearest current casualty figures found are Al Jazeera's August 28 compilation of latest official figures showing 3,527 killed in Iran, 60 Israelis killed, and 28 killed in Gulf states, while AP's latest Pentagon-based cost report says 18 U.S. service members have been killed in direct conflict-related incidents and 21 in the broader official tally. Recent AP reporting on December 14 also confirms Iran claimed a new drone attack on Ali Al Salem Air Base in Kuwait, underscoring that Gulf-base threats and maritime-security tensions remain active even as many detailed U.S. force and weapons-use totals are no longer publicly released."
     },
     {
       "date": "2026-12-17",
