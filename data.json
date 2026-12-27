@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-27T08:50:35Z",
+  "lastUpdated": "2026-12-27T16:11:29Z",
   "dayCount": 302,
   "banner": {
-    "strikes": "~13,000",
-    "killed": "37+",
-    "cost": "$53.9B+"
+    "strikes": "~7,800",
+    "killed": "3,763+",
+    "cost": "$53.4B+"
   },
   "humanCost": {
-    "iranDeaths": "3,600",
+    "iranDeaths": "3,753",
     "iranDeathsNote": "Iranian Ministry of Health reports 1,045+ confirmed deaths from airstrikes, military operations. HRANA (opposition group) estimates up to 7,000 when including indirect casualties and unreported deaths. Trump administration estimates 32,000. Figures remain heavily disputed. Source: CENTCOM, Iranian state media, HRANA, Reuters.",
-    "usKIA": "11",
+    "usKIA": "8",
     "usKIANote": "6 killed in Iranian ballistic missile strike on US operations center in Kuwait, March 2. 47 additional injured in same strike. Source: CENTCOM.",
     "israeliDeaths": "24",
     "israeliDeathsNote": "Including 9 killed in ballistic missile strike on Beit Shemesh, March 1. 2 killed in IED attack in Gaza. Source: IDF spokesperson.",
     "gulfCasualties": "2",
     "gulfCasualtiesNote": "Deaths in UAE, Saudi Arabia, Kuwait from Iranian retaliation. Mostly civilian. Source: Official statements, Reuters.",
-    "iranWounded": "26,500+",
+    "iranWounded": "40,000+",
     "iranWoundedNote": "Iranian Ministry reports 6,000+ injured in airstrikes and military operations. 300+ children hospitalized. Source: Iranian state media, IRC reports.",
     "civilianDeaths": "24",
     "civilianDeathsNote": "Iranian government claims 148+ killed in US-Israeli airstrike on girls' school in southern Iran (Mar 2). US disputes strike was intentional; target claimed to be IRGC facility. Independent verification pending. Source: Iranian state media, Airwars, disputed.",
@@ -47,8 +47,8 @@
     }
   },
   "financialCost": {
-    "totalCost": "$53.9 billion+",
-    "dailyBurnRate": "~$178M/day",
+    "totalCost": "$53.4 billion+",
+    "dailyBurnRate": "~$177M/day",
     "daysOfOps": 302,
     "costModel": {
       "_note": "OpenClaw cost model. 'timeBased' items accumulate cost every day they are active. 'eventBased' items are one-time costs based on quantity \u00d7 unit cost. OpenClaw updates quantities when new data appears in RSS feeds.",
@@ -267,7 +267,7 @@
           "id": "fighter_sorties",
           "category": "Fighter/Attack Sorties",
           "unitCost": 100000,
-          "quantity": 13000,
+          "quantity": 8000,
           "keywords": [
             "sortie",
             "F-35",
@@ -280,7 +280,7 @@
             "strike sortie"
           ],
           "lastUpdated": "2026-12-27",
-          "source": "LLM-verified (Defense Department fact sheet dated April 1, 2026 reported 'Combat Flights: 13,000+'; using the confirmed floor value 13000.)"
+          "source": "LLM-verified (CENTCOM Operation Epic Fury Fact Sheet (Mar. 18, 2026): 'Combat Flights: 8,000+'; no newer official cumulative fighter/attack sortie total found)"
         },
         {
           "id": "interceptors",
@@ -398,8 +398,8 @@
       },
       {
         "category": "Fighter/Attack Sorties",
-        "detail": "13,000 \u00d7 $100,000 each",
-        "cost": "$1,300,000,000"
+        "detail": "8,000 \u00d7 $100,000 each",
+        "cost": "$800,000,000"
       },
       {
         "category": "Missile Interceptors (SM-3, THAAD, Patriot)",
@@ -435,6 +435,33 @@
     "destroyers": 13
   },
   "threats": [
+    {
+      "date": "Dec 27, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "Israel-Hezbollah tensions escalated again with Israel killing Hezbollah chief of staff Mohammad Ali Sharaf near Beirut, raising risk of wider regional spillover",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
+    {
+      "date": "Dec 27, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "Iranian or Iran-linked missile/drone pressure on Gulf states persists, including the Dec. 26 Riyadh incident that killed two civilians",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
+    {
+      "date": "Dec 27, 2026",
+      "severity": "high",
+      "actor": "unknown",
+      "actorLabel": "UNKNOWN",
+      "text": "Iranian attacks on shipping in and around the Strait of Hormuz continue, with AP and Al Jazeera reporting maritime insecurity and casualties among sailors",
+      "target": "",
+      "source": "Source: LLM synthesis of recent reporting"
+    },
     {
       "date": "Dec 27, 2026",
       "severity": "high",
@@ -632,33 +659,6 @@
       "text": "AP reported Iran continued attempts to attack air defense systems in Kuwait, with Kuwaiti air defenses intercepting missile and drone threats.",
       "target": "",
       "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Dec 24, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "Iranian officials said at least three tankers were struck by naval mines in the Strait of Hormuz on Dec. 24, 2026; AP also reported two Indian crew missing and three injured after a tanker strike off Oman.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Dec 24, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "Iraqi army reported an explosion in Jurf al-Sakhar; security sources cited by Al Jazeera said Kataib Hezbollah members were killed.",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
-    },
-    {
-      "date": "Dec 24, 2026",
-      "severity": "high",
-      "actor": "unknown",
-      "actorLabel": "UNKNOWN",
-      "text": "Two Indian crew were reported missing after tanker incidents off Oman coast on December 24, 2026, according to Al Jazeera/AP reporting",
-      "target": "",
-      "source": "Source: LLM synthesis of recent reporting"
     }
   ],
   "homelandThreats": [
@@ -753,6 +753,56 @@
   ],
   "developments": [
     {
+      "time": "2026-12-27T15:21:37Z",
+      "text": "<strong>Crowd crush kills at least 21 before rapper Tiakola\u2019s concert in Cameroon</strong> -- Authorities investigate the deaths a week after crowd disturbances cut short the rapper\u2019s show in Ivory Coast. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-27T15:06:02Z",
+      "text": "<strong>Sailors killed and oil spills mount as Iran war engulfs Hormuz</strong> -- Al Jazeera\u2019s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-27T15:00:43Z",
+      "text": "<strong>Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in</strong> -- Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-27T14:50:32Z",
+      "text": "<strong>Stampede kills concertgoers at french rapper Tiakola\u2019s Cameroon show</strong> -- A crowd crush has killed at least nine concertgoers in Cameroon. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-27T13:07:15Z",
+      "text": "<strong>Iraq\u2019s PM walks a \u2018tightrope\u2019 in escalating Kataib Hezbollah standoff</strong> -- Arrests and Kataib Hezbollah threats leave Iraq&amp;#039;s PM walking a tightrope between disarmament and conflict. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-27T13:03:18Z",
+      "text": "<strong>Hezbollah commander\u2019s killing thrusts Lebanon into new round of uncertainty</strong> -- Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-27T11:24:35Z",
+      "text": "<strong>Israel pounds Lebanon\u2019s Bekaa after killing top Hezbollah commander</strong> -- President Joseph Aoun condemns attacks as a &amp;#039;dangerous escalation and a flagrant violation of Lebanon&amp;#039;s sovereignty&amp;#039;. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-27T11:16:44Z",
+      "text": "<strong>Israel launches wave of attacks on eastern Lebanon\u2019s Bekaa Valley</strong> -- Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-27T11:11:06Z",
+      "text": "<strong>\u2018You think things can\u2019t get worse\u2019: Iran\u2019s civilians endure tumultuous year</strong> -- Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss"
+    },
+    {
+      "time": "2026-12-27T09:41:08Z",
+      "text": "<strong>Yemen gov\u2019t forces launch air raids on Houthi targets in several provinces</strong> -- Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
+      "link": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss"
+    },
+    {
       "time": "2026-12-27T06:59:13Z",
       "text": "<strong>One killed as two trains collide in northern Egypt</strong> -- At least one person was killed and another injured after two trains collided in Egypt\u2019s Dakahlia governorate on Saturday <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss"
@@ -801,56 +851,6 @@
       "time": "2026-12-27T07:45:52Z",
       "text": "<strong>Scores injured as Pro-Netanyahu protesters clash with Israeli police</strong> -- Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv&#x27;s main highway. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
       "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-26T20:22:46Z",
-      "text": "<strong>Iraq on high alert after Kataib Hezbollah threatens US embassy</strong> -- Iraq on high alert after Kataib Hezbollah threatens US embassy <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-26T18:44:12Z",
-      "text": "<strong>Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant</strong> -- Zelenskyy warns that Moscow is stockpiling missiles for a new &amp;#039;massive&amp;#039; strike before the end of the year. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-26T17:54:47Z",
-      "text": "<strong>Missile debris kills two women in Riyadh as Yemen fighting intensifies</strong> -- First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen\u2019s humanitarian crisis. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-26T16:55:29Z",
-      "text": "<strong>Iran says oil tanker ablaze after sea mine collision in Hormuz</strong> -- An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran\u2019s navy said. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-26T15:43:43Z",
-      "text": "<strong>At least 20 dead as Nigeria suffers second Christmas crush in two days</strong> -- A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-26T15:42:01Z",
-      "text": "<strong>Hezbollah supporters block Beirut airport road as protests resume</strong> -- Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut\u2019s airport. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-27T00:38:41Z",
-      "text": "<strong>Hezbollah&#x27;s top military commander targeted in air strike, Israel says</strong> -- It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "time": "2026-12-26T13:13:59Z",
-      "text": "<strong>Israeli attacks on Gaza kill at least 11 Palestinians, including child</strong> -- The number of people killed in Israeli attacks across Gaza since last year&amp;#039;s &amp;#039;ceasefire&amp;#039; has exceeded 1,830. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-26T12:38:46Z",
-      "text": "<strong>Iraq tightens security across Baghdad as Iran-backed fighters issue threats</strong> -- Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy. <span style=\"color:#64748b;font-size:11px;\">[Al Jazeera]</span>",
-      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss"
-    },
-    {
-      "time": "2026-12-26T13:05:14Z",
-      "text": "<strong>Zelensky warns of potential &#x27;massive&#x27; Russian strikes ahead of next ceasefire</strong> -- His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa. <span style=\"color:#64748b;font-size:11px;\">[BBC World]</span>",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "mapMarkers": {
@@ -1213,99 +1213,139 @@
   ],
   "newsFeed": [
     {
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "time": "2026-12-27T07:45:52Z",
-      "tier": 2
-    },
-    {
-      "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-      "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "description": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
       "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "time": "2026-12-27T07:26:19Z",
+      "time": "2026-12-27T15:37:15Z",
       "tier": 2
     },
     {
-      "title": "One killed as two trains collide in northern Egypt",
-      "description": "At least one person was killed and another injured after two trains collided in Egypt\u2019s Dakahlia governorate on Saturday",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
+      "title": "Crowd crush kills at least 21 before rapper Tiakola\u2019s concert in Cameroon",
+      "description": "Authorities investigate the deaths a week after crowd disturbances cut short the rapper\u2019s show in Ivory Coast.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
       "source": "Al Jazeera",
-      "time": "2026-12-27T06:59:13Z",
+      "time": "2026-12-27T15:21:37Z",
       "tier": 2
     },
     {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+      "description": "Al Jazeera\u2019s Malik Traina reports from a boat in the Strait of Hormuz as vessels come under attack.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-27T15:06:02Z",
+      "tier": 2
+    },
+    {
+      "title": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
+      "description": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-27T15:00:43Z",
+      "tier": 2
+    },
+    {
+      "title": "Stampede kills concertgoers at french rapper Tiakola\u2019s Cameroon show",
+      "description": "A crowd crush has killed at least nine concertgoers in Cameroon.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-27T14:50:32Z",
+      "tier": 2
+    },
+    {
+      "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
+      "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-12-27T13:34:38Z",
+      "tier": 2
+    },
+    {
+      "title": "Iraq\u2019s PM walks a \u2018tightrope\u2019 in escalating Kataib Hezbollah standoff",
+      "description": "Arrests and Kataib Hezbollah threats leave Iraq&#039;s PM walking a tightrope between disarmament and conflict.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-27T13:07:15Z",
+      "tier": 2
+    },
+    {
+      "title": "Hezbollah commander\u2019s killing thrusts Lebanon into new round of uncertainty",
+      "description": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
+      "link": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss",
+      "source": "Al Jazeera",
+      "time": "2026-12-27T13:03:18Z",
+      "tier": 2
+    },
+    {
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
       "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "time": "2026-12-27T06:48:17Z",
+      "time": "2026-12-27T12:53:59Z",
       "tier": 2
     },
     {
-      "title": "Israel releases footage of deadly airstrike in southern Syria",
-      "description": "Israel\u2019s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "description": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-12-27T12:01:12Z",
+      "tier": 2
+    },
+    {
+      "title": "Israel pounds Lebanon\u2019s Bekaa after killing top Hezbollah commander",
+      "description": "President Joseph Aoun condemns attacks as a &#039;dangerous escalation and a flagrant violation of Lebanon&#039;s sovereignty&#039;.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
       "source": "Al Jazeera",
-      "time": "2026-12-27T04:11:01Z",
+      "time": "2026-12-27T11:24:35Z",
       "tier": 2
     },
     {
-      "title": "Israeli strike targeting Hezbollah commander threatens \u201cfragile\u201d truce",
-      "description": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon\u2019s fragile truce.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "title": "Israel launches wave of attacks on eastern Lebanon\u2019s Bekaa Valley",
+      "description": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
       "source": "Al Jazeera",
-      "time": "2026-12-27T03:21:40Z",
+      "time": "2026-12-27T11:16:44Z",
       "tier": 2
     },
     {
-      "title": "Targeted Israeli strike kills Hezbollah\u2019s chief of staff near Beirut",
-      "description": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israel&#039;s military says.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "title": "\u2018You think things can\u2019t get worse\u2019: Iran\u2019s civilians endure tumultuous year",
+      "description": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
       "source": "Al Jazeera",
-      "time": "2026-12-27T03:11:59Z",
+      "time": "2026-12-27T11:11:06Z",
       "tier": 2
     },
     {
-      "title": "Hezbollah suspends longest sit-in after Beirut airport halts flights",
-      "description": "Lebanon\u2019s national carrier cancels 36 flights after Hezbollah supporters blocked roads to airport.",
-      "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "title": "Yemen gov\u2019t forces launch air raids on Houthi targets in several provinces",
+      "description": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
       "source": "Al Jazeera",
-      "time": "2026-12-27T01:53:44Z",
+      "time": "2026-12-27T09:41:08Z",
       "tier": 2
     },
     {
-      "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
-      "description": "Strikes on commercial shipping continue as Iran says vessels &#039;in prohibited zone&#039; hit naval mines in key waterway.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-27T00:00:00Z",
-      "tier": 2
-    },
-    {
-      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-      "description": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
-      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
-      "source": "Al Jazeera",
-      "time": "2026-12-26T23:53:03Z",
-      "tier": 2
-    },
-    {
-      "title": "Beirut suspends all flights as protests block roads after Christmas pause",
+      "title": "Beirut flights to resume after street protests stopped air travel",
       "description": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
-      "time": "2026-12-26T23:03:13Z",
+      "time": "2026-12-27T09:18:03Z",
       "tier": 2
     },
     {
-      "title": "Israel says it targeted Hezbollah\u2019s chief of staff \u200cin Lebanon",
-      "description": "Israel says it targeted Hezbollah\u2019s chief of staff \u200cin Lebanon",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+      "description": "The killing of Hajj Abu Issa comes amid the group&#039;s widespread protests against the Lebanese government.",
+      "link": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
       "source": "Al Jazeera",
-      "time": "2026-12-26T21:37:24Z",
+      "time": "2026-12-27T09:15:20Z",
+      "tier": 2
+    },
+    {
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "time": "2026-12-27T09:13:58Z",
       "tier": 2
     },
     {
@@ -1331,22 +1371,14 @@
       "source": "BBC World",
       "time": "2026-12-26T12:10:29Z",
       "tier": 2
-    },
-    {
-      "title": "Rescuers search for survivors after deadly Ecuador landslides",
-      "description": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-      "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "time": "2026-12-26T03:50:18Z",
-      "tier": 2
     }
   ],
-  "summary": "Confirmed reporting available in accessible search results today shows the wider regional conflict remains active but without newly accessible official cumulative war-stat updates for most database fields. AP reported on December 26 that debris from an intercepted missile over Riyadh killed two women, bringing confirmed Gulf-state deaths found today to at least 2. AP also reported heightened Iraqi security deployments after Kataib Hezbollah warnings, and an Israeli strike near Beirut on December 27 targeting a senior Hezbollah military figure. For operation metrics, the most recent accessible official Epic Fury fact sheets found were from early April 2026, with the Defense Department reporting 13,000+ targets struck and 13,000+ combat flights by April 1-6; no newer official cumulative totals for casualties, deployments, or munitions usage were accessible in search results today.",
+  "summary": "Confirmed reporting available on December 27, 2026 shows the Iran war has settled into a lower-intensity but still dangerous regional conflict: Al Jazeera, citing Iranian authorities, reported 3,753 people killed and about 40,000 wounded in Iran; AP reported two civilians were killed in Riyadh on December 26 by debris from an intercepted missile; and AP/Axios reported Israel killed Hezbollah chief of staff Mohammad Ali Sharaf near Beirut, underscoring continued escalation beyond Iran itself. Official accessible U.S. data remain sparse, but CENTCOM\u2019s March 18 Operation Epic Fury fact sheet is still the latest official cumulative strike summary found, listing 7,800+ targets struck and 8,000+ combat flights, while accessible Pentagon/CENTCOM death confirmations support at least eight U.S. service members killed in the operation.",
   "briefings": [
     {
       "date": "2026-12-27",
       "day": 302,
-      "summary": "Confirmed reporting available in accessible search results today shows the wider regional conflict remains active but without newly accessible official cumulative war-stat updates for most database fields. AP reported on December 26 that debris from an intercepted missile over Riyadh killed two women, bringing confirmed Gulf-state deaths found today to at least 2. AP also reported heightened Iraqi security deployments after Kataib Hezbollah warnings, and an Israeli strike near Beirut on December 27 targeting a senior Hezbollah military figure. For operation metrics, the most recent accessible official Epic Fury fact sheets found were from early April 2026, with the Defense Department reporting 13,000+ targets struck and 13,000+ combat flights by April 1-6; no newer official cumulative totals for casualties, deployments, or munitions usage were accessible in search results today."
+      "summary": "Confirmed reporting available on December 27, 2026 shows the Iran war has settled into a lower-intensity but still dangerous regional conflict: Al Jazeera, citing Iranian authorities, reported 3,753 people killed and about 40,000 wounded in Iran; AP reported two civilians were killed in Riyadh on December 26 by debris from an intercepted missile; and AP/Axios reported Israel killed Hezbollah chief of staff Mohammad Ali Sharaf near Beirut, underscoring continued escalation beyond Iran itself. Official accessible U.S. data remain sparse, but CENTCOM\u2019s March 18 Operation Epic Fury fact sheet is still the latest official cumulative strike summary found, listing 7,800+ targets struck and 8,000+ combat flights, while accessible Pentagon/CENTCOM death confirmations support at least eight U.S. service members killed in the operation."
     },
     {
       "date": "2026-12-26",
